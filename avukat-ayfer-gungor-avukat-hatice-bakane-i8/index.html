@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Av. Ayfer Güngör & Av. Hatice Bakaner Hukuk Bürosu · Şehit Fethi Bey Caddesi</title>
+<meta name="description" content="Avukat Ayfer Güngör ve Avukat Hatice Bakaner Hukuk Bürosu: Şehit Fethi Bey Caddesi'nde özenli, gizlilik esaslı ve çözüm odaklı hukuki danışmanlık.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0b1220;
+  --ink2:#111a2e;
+  --navy:#16223d;
+  --brass:#c9a35c;
+  --brass2:#e6c98c;
+  --brass3:#8f6d2f;
+  --cream:#f4ede0;
+  --paper:#ebe2d0;
+  --muted:#9aa4b8;
+  --line:rgba(201,163,92,.22);
+  --glass:rgba(17,26,46,.55);
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --sans:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --r:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--ink);color:var(--cream);font-family:var(--sans);font-size:16px;line-height:1.7;overflow-x:hidden}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--brass);color:var(--ink)}
+.wrap{width:min(1200px,92%);margin-inline:auto}
+section{position:relative;padding:clamp(80px,11vw,150px) 0}
+.eyebrow{display:inline-flex;align-items:center;gap:12px;font-size:.78rem;letter-spacing:.32em;text-transform:uppercase;color:var(--brass);font-weight:600}
+.eyebrow::before{content:"";width:34px;height:1px;background:linear-gradient(90deg,transparent,var(--brass))}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:clamp(2.2rem,5vw,3.9rem);margin:18px 0 22px}
+h2 em,h1 em{font-style:italic;color:var(--brass2)}
+p.lead{font-size:clamp(1.02rem,1.4vw,1.18rem);color:#cfd5e2;max-width:640px}
+.gold-text{background:linear-gradient(100deg,var(--brass3),var(--brass2) 40%,#fff3d6 50%,var(--brass2) 60%,var(--brass3));background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sheen 7s linear infinite}
+@keyframes sheen{to{background-position:-250% 0}}
+
+/* preloader */
+#pre{position:fixed;inset:0;z-index:999;background:var(--ink);display:grid;place-items:center;transition:opacity .45s ease,visibility .45s}
+#pre.done{opacity:0;visibility:hidden}
+#pre svg{width:86px}
+#pre .pl{stroke-dasharray:300;stroke-dashoffset:300;animation:draw .8s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+
+/* cursor */
+.cur,.cur-ring{position:fixed;top:0;left:0;pointer-events:none;z-index:998;border-radius:50%;display:none}
+.cur{width:7px;height:7px;background:var(--brass2);margin:-3.5px 0 0 -3.5px}
+.cur-ring{width:38px;height:38px;border:1px solid rgba(230,201,140,.6);margin:-19px 0 0 -19px;transition:width .25s,height .25s,margin .25s,background .25s}
+.cur-ring.big{width:66px;height:66px;margin:-33px 0 0 -33px;background:rgba(201,163,92,.08)}
+@media (pointer:fine){.has-cursor .cur,.has-cursor .cur-ring{display:block}}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:100;transition:all .4s ease;padding:22px 0}
+header.small{padding:10px 0;background:rgba(11,18,32,.78);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand svg{width:42px;flex:none;transition:width .4s}
+header.small .brand svg{width:34px}
+.brand b{font-family:var(--serif);font-size:1.25rem;font-weight:600;display:block;line-height:1.1;white-space:nowrap}
+.brand small{font-size:.66rem;letter-spacing:.28em;text-transform:uppercase;color:var(--brass)}
+.menu{display:flex;gap:30px;list-style:none;align-items:center}
+.menu a{font-size:.88rem;letter-spacing:.06em;color:#d7dbe6;position:relative;padding:6px 0}
+.menu a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:var(--brass);transform:scaleX(0);transform-origin:right;transition:transform .35s}
+.menu a:hover::after{transform:scaleX(1);transform-origin:left}
+.btn{position:relative;display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:600;font-size:.92rem;letter-spacing:.04em;overflow:hidden;transition:box-shadow .3s,background .3s,color .3s;will-change:transform;cursor:pointer;border:0;font-family:var(--sans)}
+.btn svg{width:18px;height:18px}
+.btn-gold{background:linear-gradient(135deg,var(--brass2),var(--brass) 55%,var(--brass3));color:#1a1206;box-shadow:0 10px 30px -10px rgba(201,163,92,.7)}
+.btn-gold::before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s}
+.btn-gold:hover::before{transform:translateX(120%)}
+.btn-ghost{border:1px solid var(--line);color:var(--cream);background:rgba(255,255,255,.03);backdrop-filter:blur(8px)}
+.btn-ghost:hover{border-color:var(--brass);background:rgba(201,163,92,.1)}
+.btn span{position:relative}
+.nav .btn{padding:11px 22px;font-size:.84rem}
+.burger{display:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:rgba(255,255,255,.03);position:relative;cursor:pointer}
+.burger i{position:absolute;left:13px;right:13px;height:1.5px;background:var(--cream);transition:transform .4s,opacity .3s,top .4s}
+.burger i:nth-child(1){top:16px}.burger i:nth-child(2){top:22px}.burger i:nth-child(3){top:28px}
+.open .burger i:nth-child(1){top:22px;transform:rotate(45deg)}
+.open .burger i:nth-child(2){opacity:0;transform:scaleX(0)}
+.open .burger i:nth-child(3){top:22px;transform:rotate(-45deg)}
+
+/* hero */
+.hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:140px 0 90px;overflow:hidden;background:radial-gradient(1200px 700px at 75% 30%,rgba(201,163,92,.13),transparent 60%),radial-gradient(900px 600px at 10% 90%,rgba(40,70,130,.35),transparent 60%),linear-gradient(180deg,#0a101d,#0e1628 60%,var(--ink))}
+#sky{position:absolute;inset:0;width:100%;height:100%}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.6rem,6.6vw,5.8rem);margin:22px 0 26px}
+.hero h1 .w{display:inline-block;white-space:nowrap}
+.hero h1 .ch{display:inline-block}
+.js .hero h1 .ch{opacity:0;transform:translateY(.55em) rotate(4deg);filter:blur(6px);transition:opacity .7s,transform .8s cubic-bezier(.2,.8,.2,1),filter .7s}
+.js .hero h1.go .ch{opacity:1;transform:none;filter:none}
+.names{font-family:var(--serif);font-size:clamp(1.15rem,2vw,1.5rem);color:var(--brass2);font-style:italic;margin-top:10px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:38px}
+.hero-meta{display:flex;flex-wrap:wrap;gap:22px;margin-top:44px;font-size:.85rem;color:var(--muted)}
+.hero-meta span{display:flex;align-items:center;gap:8px}
+.hero-meta svg{width:16px;color:var(--brass)}
+.scene{position:relative;aspect-ratio:1/1.1;width:100%;max-width:500px;margin-inline:auto}
+.scene .layer{position:absolute;inset:0;will-change:transform}
+.scene svg{width:100%;height:100%}
+.beam{transform-origin:200px 128px;animation:balance 6s ease-in-out infinite}
+.pan-l{animation:panL 6s ease-in-out infinite}
+.pan-r{animation:panR 6s ease-in-out infinite}
+@keyframes balance{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@keyframes panL{0%,100%{transform:translateY(13px)}50%{transform:translateY(-13px)}}
+@keyframes panR{0%,100%{transform:translateY(-13px)}50%{transform:translateY(13px)}}
+.halo{animation:spin 40s linear infinite;transform-origin:200px 220px}
+@keyframes spin{to{transform:rotate(360deg)}}
+.scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-size:.7rem;letter-spacing:.3em;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:10px}
+.scroll-hint i{width:1px;height:44px;background:linear-gradient(var(--brass),transparent);animation:drop 2s ease-in-out infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* marquee */
+.marquee{border-block:1px solid var(--line);background:linear-gradient(90deg,#0d1526,#121c33,#0d1526);overflow:hidden;padding:22px 0}
+.track{display:flex;width:max-content;animation:mq 38s linear infinite}
+.track span{font-family:var(--serif);font-size:clamp(1.4rem,2.6vw,2.1rem);font-style:italic;padding:0 34px;white-space:nowrap;color:#e8dcc2;display:flex;align-items:center;gap:34px}
+.track span::after{content:"§";color:var(--brass);font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,90px);align-items:center}
+.partners{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.partner{border-radius:var(--r);padding:30px 24px;background:linear-gradient(160deg,rgba(201,163,92,.12),rgba(17,26,46,.7));border:1px solid var(--line);text-align:center;position:relative;overflow:hidden}
+.partner:nth-child(2){transform:translateY(40px)}
+.partner svg{width:96px;margin:0 auto 18px}
+.partner h3{font-size:1.45rem}
+.partner p{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);margin-top:6px}
+.about-txt p+p{margin-top:16px}
+.about-txt p{color:#c9cfdb}
+.sig{margin-top:30px;font-family:var(--serif);font-style:italic;font-size:1.4rem;color:var(--brass2)}
+
+/* services */
+.services{background:linear-gradient(180deg,var(--ink),#0f1830 50%,var(--ink))}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-bottom:56px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;perspective:1200px}
+.card{position:relative;padding:34px 30px 32px;border-radius:var(--r);background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transform-style:preserve-3d;transition:transform .25s ease-out,border-color .3s,box-shadow .3s;overflow:hidden;--mx:50%;--my:50%}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx) var(--my),rgba(230,201,140,.16),transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover{border-color:rgba(201,163,92,.55);box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+.card:hover::before{opacity:1}
+.ico{width:62px;height:62px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(145deg,rgba(201,163,92,.22),rgba(201,163,92,.04));border:1px solid var(--line);margin-bottom:24px;transform:translateZ(40px)}
+.ico svg{width:30px;height:30px;color:var(--brass2)}
+.card h3{font-size:1.6rem;margin-bottom:10px;transform:translateZ(30px)}
+.card p{color:#b9c1d1;font-size:.95rem;transform:translateZ(20px)}
+.card .num{position:absolute;top:22px;right:26px;font-family:var(--serif);font-size:2.6rem;color:rgba(201,163,92,.16)}
+.note{margin-top:28px;font-size:.82rem;color:var(--muted);display:flex;gap:10px;align-items:center}
+.note svg{width:16px;color:var(--brass);flex:none}
+
+/* why */
+.why-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,6vw,90px);align-items:start}
+.counters{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.counter{padding:24px 18px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.02);text-align:center}
+.counter b{font-family:var(--serif);font-size:clamp(2.2rem,4vw,3.2rem);font-weight:600;display:block;line-height:1}
+.counter small{display:block;margin-top:10px;font-size:.78rem;color:var(--muted);letter-spacing:.06em}
+.pillars{display:grid;gap:16px}
+.pillar{display:grid;grid-template-columns:auto 1fr;gap:22px;padding:26px 28px;border-radius:var(--r);border:1px solid var(--line);background:linear-gradient(120deg,rgba(201,163,92,.07),transparent 60%);transition:transform .4s,background .4s}
+.pillar:hover{transform:translateX(8px);background:linear-gradient(120deg,rgba(201,163,92,.15),transparent 70%)}
+.pillar .ico{margin:0;width:54px;height:54px;transform:none}
+.pillar h3{font-size:1.45rem;margin-bottom:4px}
+.pillar p{color:#b9c1d1;font-size:.94rem}
+
+/* gallery */
+.gallery{background:radial-gradient(800px 500px at 50% 0%,rgba(201,163,92,.08),transparent 70%)}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:18px}
+.tile{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#0f1729}
+.tile svg{width:100%;height:100%;transition:transform 1.2s cubic-bezier(.2,.8,.2,1)}
+.tile:hover svg{transform:scale(1.06)}
+.tile figcaption{position:absolute;left:18px;bottom:16px;right:18px;font-family:var(--serif);font-size:1.25rem;font-style:italic;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.7)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(6,10,20,.75));pointer-events:none}
+.tile figcaption{z-index:2}
+.t1{grid-column:span 2;grid-row:span 2}
+.t4{grid-column:span 2}
+.flick{animation:flick 4s ease-in-out infinite}
+@keyframes flick{0%,100%{opacity:.85}45%{opacity:1}50%{opacity:.7}55%{opacity:1}}
+.drift{animation:drift 9s ease-in-out infinite}
+@keyframes drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+/* reviews placeholder */
+.reviews{padding-top:0}
+.rev{border:1px dashed rgba(201,163,92,.4);border-radius:var(--r);padding:44px 30px;text-align:center;background:rgba(255,255,255,.02)}
+.rev svg{width:44px;margin:0 auto 16px;color:var(--brass)}
+.rev h3{font-size:1.8rem}
+.rev p{color:var(--muted);margin-top:8px}
+
+/* hours + location */
+.info-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:24px}
+.panel{border-radius:22px;border:1px solid var(--line);background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:clamp(28px,4vw,46px);position:relative;overflow:hidden}
+.clock{width:150px;margin:6px 0 24px}
+.clock .hand-m{transform-origin:60px 60px;animation:spin 12s linear infinite}
+.clock .hand-h{transform-origin:60px 60px;animation:spin 144s linear infinite}
+.hours-list{list-style:none;margin-top:18px;border-top:1px solid var(--line)}
+.hours-list li{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line);font-size:.95rem;color:#cfd5e2}
+.hours-list li span:last-child{color:var(--brass2);font-family:var(--serif);font-size:1.12rem;font-style:italic}
+.map{padding:0;min-height:440px}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.6) invert(.9) hue-rotate(180deg) contrast(.9) brightness(.95)}
+.map-tag{position:absolute;left:18px;bottom:18px;right:18px;z-index:2;padding:16px 20px;border-radius:14px;background:rgba(11,18,32,.85);backdrop-filter:blur(10px);border:1px solid var(--line);display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.map-tag b{font-family:var(--serif);font-size:1.2rem;font-weight:600}
+.map-tag small{display:block;color:var(--muted);font-size:.8rem}
+.map-tag a{font-size:.85rem;color:var(--brass2);border-bottom:1px solid var(--brass);padding-bottom:2px}
+
+/* contact */
+.contact{background:linear-gradient(180deg,var(--ink),#0d1527)}
+.contact-box{position:relative;border-radius:28px;padding:clamp(36px,6vw,80px);overflow:hidden;border:1px solid var(--line);background:radial-gradient(700px 400px at 100% 0%,rgba(201,163,92,.18),transparent 60%),linear-gradient(140deg,#14203a,#0d1528)}
+.contact-box .deco{position:absolute;right:-60px;bottom:-60px;width:360px;opacity:.12;pointer-events:none}
+.c-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px;position:relative}
+.c-item{padding:26px 24px;border-radius:18px;background:rgba(11,18,32,.55);border:1px solid var(--line);transition:transform .35s,border-color .35s}
+.c-item:hover{transform:translateY(-6px);border-color:var(--brass)}
+.c-item svg{width:26px;color:var(--brass2);margin-bottom:14px}
+.c-item small{display:block;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--brass)}
+.c-item b{display:block;font-family:var(--serif);font-size:1.35rem;font-weight:600;margin-top:6px;line-height:1.25}
+.c-item p{font-size:.85rem;color:var(--muted);margin-top:6px}
+
+/* footer */
+footer{padding:70px 0 30px;border-top:1px solid var(--line);background:#080d18}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
+footer h4{font-family:var(--serif);font-size:1.25rem;font-weight:600;margin-bottom:14px;color:var(--brass2)}
+footer ul{list-style:none}
+footer li{margin:8px 0;color:var(--muted);font-size:.9rem}
+footer li a:hover{color:var(--brass2)}
+.f-bottom{margin-top:50px;padding-top:24px;border-top:1px solid rgba(255,255,255,.06);display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.8rem;color:#6f7a90}
+.legal{font-size:.78rem;color:#6f7a90;margin-top:16px;max-width:420px}
+.preview{background:linear-gradient(90deg,#1a1306,#2a1f0a,#1a1306);color:#e6c98c;text-align:center;font-size:.76rem;letter-spacing:.04em;padding:12px 16px;border-top:1px solid rgba(201,163,92,.35)}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(40px);transition:opacity 1s cubic-bezier(.2,.8,.2,1),transform 1s cubic-bezier(.2,.8,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.d1{transition-delay:.1s}.js .rv.d2{transition-delay:.2s}.js .rv.d3{transition-delay:.3s}
+
+/* responsive */
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .gal{grid-template-columns:repeat(2,1fr)}
+  .t4{grid-column:span 2}
+}
+@media (max-width:900px){
+  .menu{position:fixed;inset:0;flex-direction:column;justify-content:center;gap:26px;background:rgba(8,13,24,.96);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);clip-path:circle(0 at calc(100% - 44px) 44px);transition:clip-path .7s cubic-bezier(.7,0,.2,1);z-index:-1}
+  .open .menu{clip-path:circle(150% at calc(100% - 44px) 44px)}
+  .menu a{font-family:var(--serif);font-size:2rem}
+  .menu li{opacity:0;transform:translateY(20px);transition:opacity .4s,transform .4s}
+  .open .menu li{opacity:1;transform:none}
+  .open .menu li:nth-child(2){transition-delay:.05s}.open .menu li:nth-child(3){transition-delay:.1s}.open .menu li:nth-child(4){transition-delay:.15s}.open .menu li:nth-child(5){transition-delay:.2s}.open .menu li:nth-child(6){transition-delay:.25s}
+  .burger{display:block}
+  .nav>.btn{display:none}
+  .hero-grid,.about-grid,.why-grid,.info-grid{grid-template-columns:1fr}
+  .scene{max-width:340px;order:-1;margin-bottom:-10px}
+  .c-grid,.f-grid{grid-template-columns:1fr}
+  .partner:nth-child(2){transform:none}
+}
+@media (max-width:600px){
+  .cards{grid-template-columns:1fr}
+  .gal{grid-template-columns:1fr;grid-auto-rows:210px}
+  .t1,.t4{grid-column:auto;grid-row:auto}
+  .t1{grid-row:span 1}
+  .counters{grid-template-columns:1fr 1fr 1fr;gap:10px}
+  .counter{padding:18px 8px}
+  .brand b{font-size:1.02rem}
+  .brand small{font-size:.56rem;letter-spacing:.18em}
+  .hero-cta .btn{flex:1 1 100%;justify-content:center}
+  .pillar{grid-template-columns:1fr;gap:14px}
+  .map{min-height:380px}
+}
+@media (max-width:380px){.brand small{display:none}}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  .js .rv,.js .hero h1 .ch{opacity:1!important;transform:none!important;filter:none!important}
+  .track{animation:none}
+}
+</style>
+</head>
+<body>
+
+<div id="pre" aria-hidden="true">
+  <svg viewBox="0 0 100 100" fill="none" stroke="#c9a35c" stroke-width="2" stroke-linecap="round">
+    <path class="pl" d="M50 14v70M30 84h40M22 30h56M22 30l-12 26h24zM78 30l-12 26h24zM10 56a12 6 0 0 0 24 0M66 56a12 6 0 0 0 24 0"/>
+  </svg>
+</div>
+<div class="cur"></div><div class="cur-ring"></div>
+
+<header id="top">
+  <div class="wrap nav">
+    <a href="#" class="brand" aria-label="Ana sayfa">
+      <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22.5" stroke="#c9a35c" stroke-width="1.2"/><path d="M24 11v25M17 36h14M13 17h22M13 17l-5 10h10zM35 17l-5 10h10zM8 27a5 2.6 0 0 0 10 0M30 27a5 2.6 0 0 0 10 0" stroke="#e6c98c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span><b>Güngör &amp; Bakaner</b><small>Hukuk Bürosu</small></span>
+    </a>
+    <ul class="menu" id="menu">
+      <li><a href="#hakkimizda">Hakkımızda</a></li>
+      <li><a href="#hizmetler">Hizmetler</a></li>
+      <li><a href="#neden">Neden Biz</a></li>
+      <li><a href="#galeri">Atmosfer</a></li>
+      <li><a href="#konum">Konum</a></li>
+      <li><a href="#iletisim">İletişim</a></li>
+    </ul>
+    <a href="#iletisim" class="btn btn-gold mag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>Hemen Ara</span></a>
+    <button class="burger" id="burger" aria-label="Menüyü aç" aria-expanded="false"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Hukuk Bürosu · Şehit Fethi Bey Caddesi</span>
+      <h1 id="heroTitle">Hakkınız, <em>emin</em> ellerde.</h1>
+      <p class="lead">Av. Ayfer Güngör ve Av. Hatice Bakaner; her dosyaya sabırla, titizlikle ve dürüstlükle yaklaşan bir hukuk bürosu. Sorunuzu dinler, seçeneklerinizi açıkça anlatır, süreci birlikte yürütürüz.</p>
+      <p class="names">Av. Ayfer Güngör &nbsp;·&nbsp; Av. Hatice Bakaner</p>
+      <div class="hero-cta">
+        <a href="#iletisim" class="btn btn-gold mag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>Hemen Ara</span></a>
+        <a href="#konum" class="btn btn-ghost mag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Büroya Yol Tarifi</span></a>
+      </div>
+      <div class="hero-meta">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10V6z"/></svg>Gizlilik esaslı görüşme</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Randevu ile danışmanlık</span>
+      </div>
+    </div>
+    <div class="scene" id="scene" aria-hidden="true">
+      <div class="layer" data-depth="0.15">
+        <svg viewBox="0 0 400 440"><defs><radialGradient id="hg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#e6c98c" stop-opacity=".35"/><stop offset="1" stop-color="#e6c98c" stop-opacity="0"/></radialGradient></defs>
+          <circle cx="200" cy="220" r="190" fill="url(#hg)"/>
+          <g class="halo" fill="none" stroke="#c9a35c" stroke-opacity=".35"><circle cx="200" cy="220" r="170" stroke-dasharray="2 10"/><circle cx="200" cy="220" r="140" stroke-dasharray="40 14" stroke-opacity=".2"/></g>
+        </svg>
+      </div>
+      <div class="layer" data-depth="0.35">
+        <svg viewBox="0 0 400 440"><defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e2b3"/><stop offset=".5" stop-color="#c9a35c"/><stop offset="1" stop-color="#7d5d24"/></linearGradient></defs>
+          <!-- base -->
+          <path d="M140 400h120l-14-22h-92z" fill="url(#gold)"/>
+          <rect x="120" y="400" width="160" height="12" rx="3" fill="url(#gold)"/>
+          <rect x="194" y="128" width="12" height="252" fill="url(#gold)"/>
+          <circle cx="200" cy="118" r="14" fill="url(#gold)"/>
+          <circle cx="200" cy="118" r="5" fill="#0b1220"/>
+          <g class="beam">
+            <rect x="60" y="124" width="280" height="8" rx="4" fill="url(#gold)"/>
+            <circle cx="66" cy="128" r="6" fill="#f6e2b3"/><circle cx="334" cy="128" r="6" fill="#f6e2b3"/>
+            <g class="pan-l">
+              <path d="M66 132L30 236M66 132l36 104" stroke="#c9a35c" stroke-width="1.6"/>
+              <path d="M18 236h96a48 22 0 0 1-96 0z" fill="url(#gold)"/>
+            </g>
+            <g class="pan-r">
+              <path d="M334 132l-36 104M334 132l36 104" stroke="#c9a35c" stroke-width="1.6"/>
+              <path d="M286 236h96a48 22 0 0 1-96 0z" fill="url(#gold)"/>
+            </g>
+          </g>
+        </svg>
+      </div>
+      <div class="layer" data-depth="0.6">
+        <svg viewBox="0 0 400 440"><g fill="#e6c98c"><circle cx="70" cy="60" r="2"/><circle cx="340" cy="80" r="1.6"/><circle cx="360" cy="330" r="2.2"/><circle cx="40" cy="340" r="1.4"/><circle cx="300" cy="30" r="1.2"/></g>
+          <text x="200" y="40" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="22" fill="#c9a35c" fill-opacity=".55" letter-spacing="8">IUSTITIA</text></svg>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint"><span>KAYDIR</span><i></i></div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Adalet</span><span>Güven</span><span>Gizlilik</span><span>Özen</span><span>Şeffaflık</span><span>Kararlılık</span><span>Dürüstlük</span><span>Çözüm</span>
+    <span>Adalet</span><span>Güven</span><span>Gizlilik</span><span>Özen</span><span>Şeffaflık</span><span>Kararlılık</span><span>Dürüstlük</span><span>Çözüm</span>
+  </div>
+</div>
+
+<section id="hakkimizda">
+  <div class="wrap about-grid">
+    <div class="partners rv">
+      <div class="partner">
+        <svg viewBox="0 0 120 120"><defs><linearGradient id="ag" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e2b3"/><stop offset="1" stop-color="#8f6d2f"/></linearGradient></defs><circle cx="60" cy="60" r="56" fill="none" stroke="url(#ag)" stroke-width="1.5"/><circle cx="60" cy="60" r="47" fill="#0e1628" stroke="#c9a35c" stroke-opacity=".3"/><text x="60" y="72" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="38" fill="url(#ag)" font-weight="600">AG</text></svg>
+        <h3>Av. Ayfer Güngör</h3><p>Avukat</p>
+      </div>
+      <div class="partner">
+        <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="none" stroke="url(#ag)" stroke-width="1.5"/><circle cx="60" cy="60" r="47" fill="#0e1628" stroke="#c9a35c" stroke-opacity=".3"/><text x="60" y="72" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="38" fill="url(#ag)" font-weight="600">HB</text></svg>
+        <h3>Av. Hatice Bakaner</h3><p>Avukat</p>
+      </div>
+    </div>
+    <div class="about-txt">
+      <span class="eyebrow rv">Hakkımızda</span>
+      <h2 class="rv d1">İki avukat, <em>tek bir</em> ilke: özen.</h2>
+      <p class="rv d2">Hukuki bir sorunla karşılaştığınızda en çok ihtiyaç duyduğunuz şey, sizi gerçekten dinleyen ve durumu sade bir dille anlatan birini bulmaktır. Büromuz bu anlayışla, her görüşmeyi size özel bir yol haritası çıkarmak için bir fırsat olarak görür.</p>
+      <p class="rv d2">Av. Ayfer Güngör ve Av. Hatice Bakaner, dosyalarınızı karşılıklı güven, açık iletişim ve meslek etiğine bağlılıkla yürütür. Süreç boyunca ne olduğunu, neden olduğunu ve sırada ne beklediğini her zaman bilirsiniz.</p>
+      <div class="sig rv d3">“Her dosya, bir insanın hikâyesidir.”</div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="hizmetler">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow rv">Hizmetler</span><h2 class="rv d1">Yanınızdayız, <em>her adımda.</em></h2></div>
+      <p class="lead rv d2">Danışmanlıktan dava takibine kadar, ihtiyacınıza göre şekillenen hukuki destek.</p>
+    </div>
+    <div class="cards">
+      <article class="card tilt rv"><span class="num">01</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg></div><h3>Hukuki Danışmanlık</h3><p>Durumunuzu dinleyip haklarınızı, risklerinizi ve seçeneklerinizi anlaşılır bir dille ortaya koyarız.</p></article>
+      <article class="card tilt rv d1"><span class="num">02</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></div><h3>Sözleşme İncelemesi</h3><p>İmza öncesinde metinleri titizlikle inceler, sizi koruyacak düzenlemeler için yol gösteririz.</p></article>
+      <article class="card tilt rv d2"><span class="num">03</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M14 13l-7.5 7.5a2.1 2.1 0 0 1-3-3L11 10"/><path d="M16 16l6-6M8 8l6-6M9 7l8 8M21 11l-8-8"/></svg></div><h3>Dava Takibi</h3><p>Dosyanızı ilk günden itibaren planlı biçimde yürütür, her aşamada sizi bilgilendiririz.</p></article>
+      <article class="card tilt rv"><span class="num">04</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></div><h3>Arabuluculuk ve Uzlaşma</h3><p>Uzun süren uyuşmazlıklar yerine, mümkün olduğunda dostane ve kalıcı çözümler ararız.</p></article>
+      <article class="card tilt rv d1"><span class="num">05</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 10l9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg></div><h3>Taşınmaz İşlemleri</h3><p>Alım, satım ve kiralama süreçlerinde belgelerinizi kontrol eder, güvenli adımlar atmanıza yardımcı oluruz.</p></article>
+      <article class="card tilt rv d2"><span class="num">06</span><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>İhtarname ve Hak Koruma</h3><p>Haklarınızı zamanında ve doğru biçimde korumak için gerekli resmî adımları birlikte planlarız.</p></article>
+    </div>
+    <p class="note rv"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>Bu başlıklar örnek niteliğindedir; büronun çalışma alanlarına göre güncellenecektir.</p>
+  </div>
+</section>
+
+<section id="neden">
+  <div class="wrap why-grid">
+    <div>
+      <span class="eyebrow rv">Neden Biz</span>
+      <h2 class="rv d1">Güven, <em>ayrıntıda</em> saklıdır.</h2>
+      <p class="lead rv d2">Büyük vaatler yerine net bilgi, düzenli iletişim ve dikkatle hazırlanmış dosyalar. Bizim için iyi avukatlık budur.</p>
+      <div class="counters rv d3">
+        <div class="counter"><b class="gold-text" data-count="2">0</b><small>Kurucu avukat</small></div>
+        <div class="counter"><b class="gold-text" data-count="100" data-prefix="%">0</b><small>Gizlilik esası</small></div>
+        <div class="counter"><b class="gold-text" data-count="1">0</b><small>Merkezi adres</small></div>
+      </div>
+    </div>
+    <div class="pillars">
+      <div class="pillar rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l8 4v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10V6z"/></svg></div><div><h3>Gizlilik</h3><p>Paylaştığınız her bilgi, meslek sırrı bilinciyle korunur.</p></div></div>
+      <div class="pillar rv d1"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div><div><h3>Titiz İnceleme</h3><p>Dosyanızdaki her belge ve ayrıntı dikkatle ele alınır.</p></div></div>
+      <div class="pillar rv d2"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M12 4v16"/><circle cx="12" cy="12" r="9"/></svg></div><div><h3>Şeffaf İletişim</h3><p>Süreç, olası sonuçlar ve sonraki adımlar size açıkça anlatılır.</p></div></div>
+      <div class="pillar rv d3"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21.2l8.8-8.8a5.5 5.5 0 0 0 0-7.8z"/></svg></div><div><h3>İnsani Yaklaşım</h3><p>Sizi bir dosya numarası olarak değil, bir insan olarak dinleriz.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="galeri">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow rv">Atmosfer</span><h2 class="rv d1">Sakin, ciddi, <em>sıcak.</em></h2></div>
+      <p class="lead rv d2">Kendinizi rahat hissedeceğiniz bir ortamda, sorularınızı çekinmeden sorabilirsiniz.</p>
+    </div>
+    <div class="gal">
+      <figure class="tile t1 rv">
+        <svg viewBox="0 0 600 460" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b2a4a"/><stop offset="1" stop-color="#0a1120"/></linearGradient><radialGradient id="lamp" cx="50%" cy="0%" r="70%"><stop offset="0" stop-color="#f6d79a" stop-opacity=".55"/><stop offset="1" stop-color="#f6d79a" stop-opacity="0"/></radialGradient></defs>
+          <rect width="600" height="460" fill="url(#g1)"/>
+          <g fill="#2a3a5e" opacity=".9"><rect x="40" y="40" width="200" height="300" rx="4"/></g>
+          <g>
+            <rect x="52" y="60" width="18" height="70" fill="#7a2f2f"/><rect x="72" y="66" width="14" height="64" fill="#2f4a7a"/><rect x="88" y="56" width="20" height="74" fill="#8f6d2f"/><rect x="110" y="64" width="16" height="66" fill="#3b5a3b"/><rect x="128" y="58" width="22" height="72" fill="#6b2a2a"/><rect x="152" y="68" width="14" height="62" fill="#c9a35c"/><rect x="168" y="60" width="18" height="70" fill="#2f4a7a"/><rect x="188" y="64" width="20" height="66" fill="#7a2f2f"/><rect x="210" y="58" width="18" height="72" fill="#8f6d2f"/>
+            <rect x="52" y="150" width="20" height="74" fill="#8f6d2f"/><rect x="74" y="160" width="16" height="64" fill="#7a2f2f"/><rect x="92" y="152" width="22" height="72" fill="#2f4a7a"/><rect x="116" y="158" width="14" height="66" fill="#c9a35c"/><rect x="132" y="150" width="20" height="74" fill="#3b5a3b"/><rect x="154" y="162" width="18" height="62" fill="#6b2a2a"/><rect x="174" y="152" width="22" height="72" fill="#8f6d2f"/><rect x="198" y="158" width="30" height="66" fill="#2f4a7a"/>
+            <rect x="40" y="130" width="200" height="6" fill="#4a3a1e"/><rect x="40" y="224" width="200" height="6" fill="#4a3a1e"/><rect x="40" y="318" width="200" height="6" fill="#4a3a1e"/>
+          </g>
+          <rect x="0" y="360" width="600" height="100" fill="#0b111f"/>
+          <path d="M260 340h300l20 30H240z" fill="#3a2a14"/><rect x="240" y="370" width="340" height="10" fill="#2a1e0e"/>
+          <g class="flick"><path d="M420 120l-40 70h80z" fill="#c9a35c"/><rect x="417" y="190" width="6" height="150" fill="#8f6d2f"/><ellipse cx="420" cy="340" rx="30" ry="5" fill="#8f6d2f"/><path d="M300 190L540 190 600 460H240z" fill="url(#lamp)"/></g>
+          <g class="drift"><rect x="300" y="318" width="90" height="22" rx="2" fill="#ebe2d0"/><rect x="306" y="312" width="84" height="8" fill="#d6cbb4"/><path d="M470 330l40-10" stroke="#c9a35c" stroke-width="4" stroke-linecap="round"/></g>
+        </svg>
+        <figcaption>Dosyalarınız için sakin bir çalışma odası</figcaption>
+      </figure>
+      <figure class="tile t2 rv d1">
+        <svg viewBox="0 0 300 220" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a1e0e"/><stop offset="1" stop-color="#0b1220"/></linearGradient></defs><rect width="300" height="220" fill="url(#g2)"/>
+          <g transform="translate(150 120) rotate(-28)" class="drift"><rect x="-70" y="-16" width="100" height="32" rx="6" fill="#8f5a2a"/><rect x="-74" y="-20" width="10" height="40" rx="3" fill="#c9a35c"/><rect x="24" y="-20" width="10" height="40" rx="3" fill="#c9a35c"/><rect x="-26" y="16" width="12" height="80" rx="4" fill="#6b4320"/></g>
+          <ellipse cx="190" cy="190" rx="60" ry="10" fill="#c9a35c" opacity=".35"/><rect x="140" y="178" width="100" height="14" rx="4" fill="#5a3a1a"/></svg>
+        <figcaption>Kararlılık</figcaption>
+      </figure>
+      <figure class="tile t3 rv d2">
+        <svg viewBox="0 0 300 220" preserveAspectRatio="xMidYMid slice"><rect width="300" height="220" fill="#ebe2d0"/>
+          <g stroke="#b5a37e" stroke-width="1"><path d="M40 60h220M40 80h200M40 100h210M40 120h180M40 140h220M40 160h150"/></g>
+          <text x="40" y="44" font-family="Cormorant Garamond,serif" font-size="22" fill="#16223d" font-style="italic">Sözleşme</text>
+          <path d="M150 190c20-30 30 10 50-12s20 8 40-4" fill="none" stroke="#16223d" stroke-width="2.4" stroke-linecap="round" class="pl2"/>
+          <circle cx="250" cy="60" r="22" fill="none" stroke="#7a2f2f" stroke-width="2"/><text x="250" y="66" text-anchor="middle" font-family="Cormorant Garamond,serif" font-size="16" fill="#7a2f2f">§</text></svg>
+        <figcaption style="color:#16223d;text-shadow:none">Özenle hazırlanan belgeler</figcaption>
+      </figure>
+      <figure class="tile t4 rv">
+        <svg viewBox="0 0 600 220" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#253a66"/><stop offset="1" stop-color="#0b1220"/></linearGradient></defs><rect width="600" height="220" fill="url(#g4)"/>
+          <path d="M150 70L300 20l150 50z" fill="#c9a35c"/><rect x="150" y="70" width="300" height="10" fill="#e6c98c"/>
+          <g fill="#ebe2d0" opacity=".9"><rect x="170" y="86" width="20" height="100"/><rect x="220" y="86" width="20" height="100"/><rect x="270" y="86" width="20" height="100"/><rect x="310" y="86" width="20" height="100"/><rect x="360" y="86" width="20" height="100"/><rect x="410" y="86" width="20" height="100"/></g>
+          <rect x="140" y="186" width="320" height="12" fill="#c9a35c"/><rect x="120" y="198" width="360" height="22" fill="#8f6d2f"/>
+          <g fill="#e6c98c" class="flick"><circle cx="60" cy="40" r="1.6"/><circle cx="530" cy="30" r="2"/><circle cx="560" cy="90" r="1.2"/><circle cx="90" cy="110" r="1.4"/></g></svg>
+        <figcaption>Hukukun köklü geleneği</figcaption>
+      </figure>
+      <figure class="tile t5 rv d1">
+        <svg viewBox="0 0 300 220" preserveAspectRatio="xMidYMid slice"><defs><radialGradient id="g5" cx="50%" cy="40%" r="70%"><stop offset="0" stop-color="#3a2a14"/><stop offset="1" stop-color="#0b1220"/></radialGradient></defs><rect width="300" height="220" fill="url(#g5)"/>
+          <path d="M120 120h60v40a30 30 0 0 1-60 0z" fill="#ebe2d0"/><path d="M180 128a14 14 0 0 1 0 26" fill="none" stroke="#ebe2d0" stroke-width="5"/><ellipse cx="150" cy="190" rx="54" ry="7" fill="#c9a35c" opacity=".5"/>
+          <g fill="none" stroke="#e6c98c" stroke-opacity=".6" stroke-width="2.5" stroke-linecap="round" class="drift"><path d="M138 108c-8-12 8-18 0-32"/><path d="M152 108c-8-12 8-18 0-32"/><path d="M166 108c-8-12 8-18 0-32"/></g></svg>
+        <figcaption>Rahat bir ilk görüşme</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="wrap">
+    <div class="rev rv">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 17h3l2-4V7H5v6h3zm8 0h3l2-4V7h-6v6h3z"/></svg>
+      <h3>Google yorumlarınız burada görünecek</h3>
+      <p>Bu alan, büronun gerçek müvekkil değerlendirmeleri için ayrılmıştır.</p>
+    </div>
+  </div>
+</section>
+
+<section id="konum" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow rv">Saatler &amp; Konum</span><h2 class="rv d1">Kapımız <em>açık,</em> yolunuz kısa.</h2></div>
+    </div>
+    <div class="info-grid">
+      <div class="panel rv">
+        <svg class="clock" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="56" fill="none" stroke="#c9a35c" stroke-width="1.5"/><g stroke="#c9a35c" stroke-width="2"><path d="M60 8v8M60 104v8M8 60h8M104 60h8"/></g><line class="hand-h" x1="60" y1="60" x2="60" y2="34" stroke="#e6c98c" stroke-width="3" stroke-linecap="round"/><line class="hand-m" x1="60" y1="60" x2="60" y2="20" stroke="#f4ede0" stroke-width="1.6" stroke-linecap="round"/><circle cx="60" cy="60" r="4" fill="#c9a35c"/></svg>
+        <h3 style="font-size:2rem">Çalışma Saatleri</h3>
+        <p style="color:#b9c1d1;margin-top:6px">Güncel çalışma saatleri ve randevu için lütfen bizi arayın.</p>
+        <ul class="hours-list">
+          <li><span>Hafta içi</span><span>Bizi arayın</span></li>
+          <li><span>Cumartesi</span><span>Bizi arayın</span></li>
+          <li><span>Pazar</span><span>Bizi arayın</span></li>
+        </ul>
+      </div>
+      <div class="panel map rv d1">
+        <iframe src="https://maps.google.com/maps?q=38.4252808,27.1331772&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Büro konumu haritası"></iframe>
+        <div class="map-tag"><div><b>Şehit Fethi Bey Caddesi</b><small>Güngör &amp; Bakaner Hukuk Bürosu</small></div><a href="https://www.google.com/maps/dir/?api=1&destination=38.4252808,27.1331772" target="_blank" rel="noopener">Yol tarifi al →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="iletisim">
+  <div class="wrap">
+    <div class="contact-box rv">
+      <svg class="deco" viewBox="0 0 100 100" fill="none" stroke="#e6c98c" stroke-width="1.5"><path d="M50 14v70M30 84h40M22 30h56M22 30l-12 26h24zM78 30l-12 26h24zM10 56a12 6 0 0 0 24 0M66 56a12 6 0 0 0 24 0"/></svg>
+      <span class="eyebrow">İletişim</span>
+      <h2>İlk adımı <em>birlikte</em> atalım.</h2>
+      <p class="lead">Hukuki sorunuzu konuşmak ve randevu oluşturmak için bize ulaşın. Görüşmeleriniz gizlilik içinde gerçekleşir.</p>
+      <div class="c-grid">
+        <div class="c-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><small>Telefon</small><b>Numaranız burada</b><p>Doğrulanan büro numarası tıklanınca arama başlatan bir bağlantı olarak eklenecek.</p></div>
+        <div class="c-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg><small>E-posta</small><b>E-posta adresiniz burada</b><p>Büroya ait doğrulanmış adres, tek tıkla e-posta yazma bağlantısıyla eklenecek.</p></div>
+        <a class="c-item" href="https://www.google.com/maps/dir/?api=1&destination=38.4252808,27.1331772" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><small>Adres</small><b>Şehit Fethi Bey Caddesi</b><p>Kapı numarası doğrulandıktan sonra eklenecek · Yol tarifi için dokunun</p></a>
+      </div>
+      <div class="hero-cta">
+        <a href="#konum" class="btn btn-gold mag"><span>Büroyu Haritada Gör</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <a href="#" class="brand"><svg viewBox="0 0 48 48" fill="none" style="width:42px"><circle cx="24" cy="24" r="22.5" stroke="#c9a35c" stroke-width="1.2"/><path d="M24 11v25M17 36h14M13 17h22M13 17l-5 10h10zM35 17l-5 10h10zM8 27a5 2.6 0 0 0 10 0M30 27a5 2.6 0 0 0 10 0" stroke="#e6c98c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Güngör &amp; Bakaner</b><small>Hukuk Bürosu</small></span></a>
+        <p class="legal">Avukat Ayfer Güngör Avukat Hatice Bakaner Hukuk Bürosu. Bu sitedeki içerikler genel bilgilendirme amaçlıdır ve hukuki görüş niteliği taşımaz.</p>
+      </div>
+      <div><h4>Bölümler</h4><ul><li><a href="#hakkimizda">Hakkımızda</a></li><li><a href="#hizmetler">Hizmetler</a></li><li><a href="#neden">Neden Biz</a></li><li><a href="#galeri">Atmosfer</a></li></ul></div>
+      <div><h4>Ziyaret</h4><ul><li>Şehit Fethi Bey Caddesi</li><li>Çalışma saatleri: Bizi arayın</li><li><a href="#konum">Haritada gör</a></li></ul></div>
+    </div>
+    <div class="f-bottom"><span>© <span id="yr">2026</span> Güngör &amp; Bakaner Hukuk Bürosu</span><a href="#top">Yukarı çık ↑</a></div>
+  </div>
+</footer>
+<div class="preview">Bu sayfa Avukat Ayfer Güngör Avukat Hatice Bakaner Hukuk Bürosu için hazırlanmış bir tasarım önizlemesidir · toprak yazılım ve geliştirme a.ş. · 05362806192</div>
+
+<script>
+(function(){
+  var d=document,root=d.documentElement;
+  root.classList.add('js');
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fine=window.matchMedia('(pointer: fine)').matches;
+  d.getElementById('yr').textContent=new Date().getFullYear();
+
+  /* split hero title */
+  var h=d.getElementById('heroTitle');
+  (function split(node){
+    Array.prototype.slice.call(node.childNodes).forEach(function(n){
+      if(n.nodeType===3){
+        var frag=d.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(function(part){
+          if(!part)return;
+          if(/^\s+$/.test(part)){frag.appendChild(d.createTextNode(' '));return;}
+          var w=d.createElement('span');w.className='w';
+          part.split('').forEach(function(c){var s=d.createElement('span');s.className='ch';s.textContent=c;w.appendChild(s);});
+          frag.appendChild(w);
+        });
+        node.replaceChild(frag,n);
+      } else if(n.nodeType===1) split(n);
+    });
+  })(h);
+  Array.prototype.forEach.call(h.querySelectorAll('.ch'),function(c,i){c.style.transitionDelay=(i*0.035)+'s';});
+
+  /* preloader (max ~0.9s) */
+  var pre=d.getElementById('pre'),started=false;
+  function start(){if(started)return;started=true;pre.classList.add('done');setTimeout(function(){h.classList.add('go');},reduce?0:150);}
+  setTimeout(start,reduce?0:850);
+
+  /* header */
+  var head=d.getElementById('top');
+  function onScroll(){head.classList.toggle('small',window.scrollY>40);}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  /* burger */
+  var burger=d.getElementById('burger');
+  burger.addEventListener('click',function(){var o=head.classList.toggle('open');burger.setAttribute('aria-expanded',o);d.body.style.overflow=o?'hidden':'';});
+  Array.prototype.forEach.call(d.querySelectorAll('#menu a'),function(a){a.addEventListener('click',function(){head.classList.remove('open');burger.setAttribute('aria-expanded','false');d.body.style.overflow='';});});
+
+  /* reveal + counters */
+  function count(el){
+    var t=+el.dataset.count,p=el.dataset.prefix||'',dur=reduce?1:1600,s=null;
+    function step(ts){if(!s)s=ts;var k=Math.min((ts-s)/dur,1),e=1-Math.pow(1-k,3);el.textContent=p+Math.round(t*e);if(k<1)requestAnimationFrame(step);}
+    requestAnimationFrame(step);
+  }
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');Array.prototype.forEach.call(e.target.querySelectorAll('[data-count]'),count);io.unobserve(e.target);}});},{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+    Array.prototype.forEach.call(d.querySelectorAll('.rv'),function(el){io.observe(el);});
+  } else {
+    Array.prototype.forEach.call(d.querySelectorAll('.rv'),function(el){el.classList.add('in');});
+    Array.prototype.forEach.call(d.querySelectorAll('[data-count]'),count);
+  }
+
+  /* canvas particles */
+  var cv=d.getElementById('sky'),ctx=cv.getContext('2d'),W,H,pts=[],dpr=Math.min(window.devicePixelRatio||1,2),mouse={x:-999,y:-999},running=true;
+  function size(){W=cv.offsetWidth;H=cv.offsetHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+    var n=Math.round(Math.min(90,W*H/16000));pts=[];
+    for(var i=0;i<n;i++)pts.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25,r:Math.random()*1.6+.4});}
+  size();window.addEventListener('resize',size);
+  cv.parentNode.addEventListener('mousemove',function(e){var r=cv.getBoundingClientRect();mouse.x=e.clientX-r.left;mouse.y=e.clientY-r.top;});
+  function draw(){
+    if(!running){requestAnimationFrame(draw);return;}
+    ctx.clearRect(0,0,W,H);
+    for(var i=0;i<pts.length;i++){var p=pts[i];
+      if(!reduce){p.x+=p.vx;p.y+=p.vy;}
+      if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+      var dx=p.x-mouse.x,dy=p.y-mouse.y,dm=dx*dx+dy*dy;if(dm<14000&&!reduce){p.x+=dx*.012;p.y+=dy*.012;}
+      ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.283);ctx.fillStyle='rgba(230,201,140,.75)';ctx.fill();
+      for(var j=i+1;j<pts.length;j++){var q=pts[j],ex=p.x-q.x,ey=p.y-q.y,dd=ex*ex+ey*ey;
+        if(dd<12000){ctx.strokeStyle='rgba(201,163,92,'+(0.16*(1-dd/12000))+')';ctx.lineWidth=.6;ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.stroke();}}
+    }
+    if(!reduce)requestAnimationFrame(draw);
+  }
+  draw();
+  if('IntersectionObserver' in window){new IntersectionObserver(function(e){running=e[0].isIntersecting;}).observe(cv);}
+
+  if(reduce)return;
+
+  /* parallax scene */
+  var layers=d.querySelectorAll('#scene .layer'),tx=0,ty=0,cx=0,cy=0,sy=0;
+  window.addEventListener('mousemove',function(e){tx=(e.clientX/window.innerWidth-.5);ty=(e.clientY/window.innerHeight-.5);});
+  window.addEventListener('scroll',function(){sy=window.scrollY;},{passive:true});
+  (function loop(){cx+=(tx-cx)*.06;cy+=(ty-cy)*.06;
+    for(var i=0;i<layers.length;i++){var k=+layers[i].dataset.depth;layers[i].style.transform='translate3d('+(cx*k*60)+'px,'+(cy*k*60-sy*k*0.35)+'px,0)';}
+    requestAnimationFrame(loop);})();
+
+  /* tilt cards */
+  if(fine){
+    Array.prototype.forEach.call(d.querySelectorAll('.tilt'),function(c){
+      c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;
+        c.style.transform='rotateX('+((.5-y)*12)+'deg) rotateY('+((x-.5)*12)+'deg) translateY(-4px)';c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%');});
+      c.addEventListener('mouseleave',function(){c.style.transform='';});
+    });
+
+    /* magnetic buttons */
+    Array.prototype.forEach.call(d.querySelectorAll('.mag'),function(b){
+      b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.3)+'px,'+((e.clientY-r.top-r.height/2)*.4)+'px)';});
+      b.addEventListener('mouseleave',function(){b.style.transform='';});
+    });
+
+    /* custom cursor */
+    root.classList.add('has-cursor');
+    var dot=d.querySelector('.cur'),ring=d.querySelector('.cur-ring'),mx=-100,my=-100,rx=-100,ry=-100;
+    window.addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;dot.style.transform='translate3d('+mx+'px,'+my+'px,0)';});
+    (function rl(){rx+=(mx-rx)*.18;ry+=(my-ry)*.18;ring.style.transform='translate3d('+rx+'px,'+ry+'px,0)';requestAnimationFrame(rl);})();
+    Array.prototype.forEach.call(d.querySelectorAll('a,button,.card,.tile'),function(el){
+      el.addEventListener('mouseenter',function(){ring.classList.add('big');});
+      el.addEventListener('mouseleave',function(){ring.classList.remove('big');});
+    });
+  }
+})();
+</script>
+</body>
+</html>
