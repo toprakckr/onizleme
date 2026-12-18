@@ -255,6 +255,42 @@ footer{background:var(--ink);color:rgba(239,233,223,.7);padding:3rem 0 2rem;bord
   *{animation:none!important;transition-duration:.01ms!important}
 }
 </style>
+<!--SINEMA-CSS--><style>
+.sinema{--serif:"Cormorant Garamond", Georgia, serif;--sans:Manrope, system-ui, sans-serif;position:relative;height:100vh;background:#EFE9DF;--sn-ink:#15130F;--sn-vurgu:#A8875A;color:var(--sn-ink);transition:color .5s}
+.sinema.hazir{height:560vh}
+.sinema.sn-koyu{--sn-ink:#EFE9DF;--sn-vurgu:#d4b17e}
+body:has(#sinema:not(.sn-koyu)) .nav:not(.scrolled){color:#15130F}
+.sn-sticky{position:sticky;top:0;height:100vh;overflow:hidden}
+.sn-canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.sn-bolum{position:absolute;left:var(--pad,6vw);top:50%;margin-top:-10vh;max-width:min(36rem,44vw);opacity:0;will-change:transform,opacity}
+.sn-bolum:first-of-type{opacity:1}
+.sn-ust{display:flex;align-items:center;gap:14px;font:600 11px/1 var(--sans,sans-serif);letter-spacing:.28em;text-transform:uppercase;color:var(--sn-ink);opacity:.75;margin-bottom:22px}
+.sn-ust:before{content:"";width:38px;height:1px;background:currentColor}
+.sn-bolum h2{font-family:var(--serif,serif);font-weight:400;font-size:clamp(2.7rem,6.2vw,6.6rem);line-height:.95;letter-spacing:-.02em;color:var(--sn-ink)}
+.sn-bolum h2 em{font-style:italic;color:var(--sn-vurgu)}
+.sn-bolum p{margin-top:22px;max-width:28rem;font:400 clamp(15px,1.15vw,17px)/1.65 var(--sans,sans-serif);color:var(--sn-ink);opacity:.8}
+.sn-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.sn-btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;border:1px solid var(--sn-ink);color:var(--sn-ink);text-decoration:none;font:500 14px/1 var(--sans,sans-serif);transition:background .35s,color .35s}
+.sn-btn.dolu,.sn-btn:hover{background:var(--sn-ink);color:#EFE9DF}
+.sn-renkler{position:absolute;right:var(--pad,6vw);bottom:7vh;display:flex;align-items:center;gap:12px}
+.sn-renk{width:26px;height:26px;border-radius:50%;border:0;padding:0;cursor:pointer;box-shadow:inset 0 0 0 1px rgba(0,0,0,.15);outline:1px solid transparent;outline-offset:4px;transition:outline-color .3s,transform .3s}
+.sn-renk.on{outline-color:var(--sn-ink);transform:scale(1.12)}
+.sn-renk-ad{font:600 11px/1 var(--sans,sans-serif);letter-spacing:.22em;text-transform:uppercase;min-width:9em;text-align:right;margin-right:6px}
+.sn-sayac{position:absolute;left:var(--pad,6vw);bottom:7vh;font:500 12px/1 var(--sans,sans-serif);letter-spacing:.2em}
+.sn-sayac b{font-weight:600}
+.sn-ipucu{position:absolute;left:50%;bottom:6vh;transform:translateX(-50%);font:600 10px/1 var(--sans,sans-serif);letter-spacing:.3em;text-transform:uppercase;opacity:calc(var(--sn-ipucu,1)*.7);transition:opacity .4s}
+.sn-ipucu:after{content:"";display:block;width:1px;height:38px;margin:12px auto 0;background:currentColor;animation:snIp 1.8s ease-in-out infinite}
+@keyframes snIp{0%,100%{transform:scaleY(.3);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}}
+.sinema.sn-yok .sn-canvas,.sinema.sn-yok .sn-renkler{display:none}
+@media (max-width:820px){
+ .sn-bolum{top:auto;bottom:15vh;margin-top:0;right:var(--pad,6vw);max-width:none}
+ .sn-bolum h2{font-size:clamp(2.4rem,11vw,3.6rem)}
+ .sn-bolum p{font-size:15px;margin-top:14px}
+ .sn-renkler{right:50%;transform:translateX(50%);bottom:auto;top:88px}
+ .sn-renk-ad{display:none}
+ .sn-sayac{bottom:5vh}
+}
+</style><!--/SINEMA-CSS-->
 </head>
 <body>
 
@@ -290,6 +326,44 @@ footer{background:var(--ink);color:rgba(239,233,223,.7);padding:3rem 0 2rem;bord
 </div>
 
 <main id="top">
+<!--SINEMA-HTML--><section class="sinema" id="sinema" aria-label="Denge">
+ <div class="sn-sticky">
+  <canvas class="sn-canvas" aria-hidden="true"></canvas>
+<div class="sn-bolum">
+  <div class="sn-ust">Ayfer Güngör · Hatice Bakaner</div>
+  <h2>Hukukta<br><em>denge</em>,<br>güvenle başlar.</h2>
+  <p>Kaydırın; terazinin iki kefesine bakalım.</p>
+  
+</div>
+<div class="sn-bolum">
+  <div class="sn-ust">01 · Dinlemek</div>
+  <h2>Önce<br>sizi<br><em>dinleriz.</em></h2>
+  <p>Her dosya, karşımızdaki insanı ve derdini doğru anlamakla başlar.</p>
+  
+</div>
+<div class="sn-bolum">
+  <div class="sn-ust">02 · İncelemek</div>
+  <h2>Her<br>satır,<br><em>dikkatle.</em></h2>
+  <p>Belgeler, sözleşmeler ve süreler titizlikle incelenir; hiçbir ayrıntı gözden kaçmasın diye.</p>
+  
+</div>
+<div class="sn-bolum">
+  <div class="sn-ust">03 · Anlatmak</div>
+  <h2>Açık,<br><em>anlaşılır</em><br>danışmanlık.</h2>
+  <p>Haklarınızı ve seçeneklerinizi sade bir dille, adım adım anlatırız.</p>
+  
+</div>
+<div class="sn-bolum">
+  <div class="sn-ust">04 · Görüşme</div>
+  <h2>Bir görüşmeyle<br><em>başlayalım.</em></h2>
+  <p>Büromuzu ziyaret edin; konunuzu birlikte değerlendirelim.</p>
+  <div class="sn-btns"><a class="sn-btn dolu" href="#iletisim">Bize Ulaşın</a><a class="sn-btn" href="#ziyaret">Adres</a></div>
+</div>
+  
+  <div class="sn-sayac"><b>01</b> / 05</div>
+  <div class="sn-ipucu">Kaydırın</div>
+ </div>
+</section><!--/SINEMA-HTML-->
 
 <section class="hero" aria-label="Giriş">
   <div class="hero-media">
@@ -706,5 +780,585 @@ footer{background:var(--ink);color:rgba(239,233,223,.7);padding:3rem 0 2rem;bord
   window.addEventListener('load', function(){ ScrollTrigger.refresh(); });
 })();
 </script>
+<!--SINEMA-JS--><script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script>window.SINEMA={"sahne":"terazi","renkler":[{"ad":"Pirinç","hex":"#A8875A"}],"arka":[[0,"#EFE9DF"],[0.3,"#E7DFD2"],[0.42,"#15130F"],[0.6,"#15130F"],[0.72,"#ECE5DA"],[1,"#EFE9DF"]],"serif":"\"Cormorant Garamond\", Georgia, serif","sans":"Manrope, system-ui, sans-serif"};</script>
+<script type="module">
+// Sinema çekirdeği: kaydırmaya bağlı gerçek zamanlı 3D açılış (Three.js). Dış görsel/video gerektirmez.
+// Sayfaya enjekte.mjs ile tek <script type="module"> olarak gömülür; window.SINEMA ayarını okur.
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+
+const AYAR = window.SINEMA || {};
+const bolum = document.getElementById('sinema');
+const yapiskan = bolum.querySelector('.sn-sticky');
+const tuval = bolum.querySelector('.sn-canvas');
+const azHareket = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const kis = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const yumusak = x => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+const araliK = (p, a, b) => yumusak(kis((p - a) / (b - a)));
+
+function webglVar() {
+  try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch { return false; }
+}
+
+// --- ortak yardımcılar: sahneler bunları kullanır ---
+function golgeDokusu() {
+  const c = document.createElement('canvas'); c.width = c.height = 256;
+  const g = c.getContext('2d'), r = g.createRadialGradient(128, 128, 0, 128, 128, 128);
+  r.addColorStop(0, 'rgba(0,0,0,0.55)'); r.addColorStop(0.45, 'rgba(0,0,0,0.22)'); r.addColorStop(1, 'rgba(0,0,0,0)');
+  g.fillStyle = r; g.fillRect(0, 0, 256, 256);
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t;
+}
+function golge(boy = 3) {
+  const m = new THREE.Mesh(new THREE.PlaneGeometry(boy, boy), new THREE.MeshBasicMaterial({ map: golgeDokusu(), transparent: true, depthWrite: false, opacity: 0.55 }));
+  m.rotation.x = -Math.PI / 2; m.renderOrder = -1; return m;
+}
+function yaziDokusu(ciz, w = 1024, h = 512) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h;
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
+  const yenile = () => { const g = c.getContext('2d'); g.clearRect(0, 0, w, h); ciz(g, w, h); t.needsUpdate = true; };
+  yenile(); if (document.fonts) document.fonts.ready.then(yenile);
+  return t;
+}
+
+// tohumlu rastgele: her açılışta aynı doku çıksın
+function tohum(a) { return () => { a |= 0; a = (a + 0x6D2B79F5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+function doku(ciz, w = 1024, h = 1024, renkli = true) {
+  const c = document.createElement('canvas'); c.width = w; c.height = h; ciz(c.getContext('2d'), w, h);
+  const t = new THREE.CanvasTexture(c); if (renkli) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
+}
+function odunDokusu(taban = '#a77d52', tohumNo = 3) {
+  const r = tohum(tohumNo);
+  return doku((g, w, h) => {
+    g.fillStyle = taban; g.fillRect(0, 0, w, h);
+    for (let i = 0; i < 260; i++) {
+      const y = r() * h, k = r();
+      g.strokeStyle = k < 0.5 ? `rgba(70,40,18,${0.05 + r() * 0.16})` : `rgba(230,190,140,${0.04 + r() * 0.08})`;
+      g.lineWidth = 0.6 + r() * 2.6; g.beginPath(); g.moveTo(0, y);
+      for (let x = 0; x <= w; x += 24) g.lineTo(x, y + Math.sin(x * 0.006 + i) * 7 + Math.sin(x * 0.03 + i * 3) * 1.5);
+      g.stroke();
+    }
+  }, 1024, 512);
+}
+function mermerDokusu(taban = '#ece6dc', damar = 'rgba(90,85,80,', tohumNo = 7) {
+  const r = tohum(tohumNo);
+  return doku((g, w, h) => {
+    g.fillStyle = taban; g.fillRect(0, 0, w, h);
+    for (let i = 0; i < 26; i++) {
+      g.strokeStyle = damar + (0.08 + r() * 0.25) + ')'; g.lineWidth = 0.6 + r() * 2.4; g.filter = `blur(${r() < 0.4 ? 1.5 : 0.4}px)`;
+      let x = r() * w, y = r() * h; g.beginPath(); g.moveTo(x, y);
+      for (let k = 0; k < 14; k++) { x += (r() - 0.3) * 120; y += (r() - 0.5) * 90; g.lineTo(x, y); }
+      g.stroke();
+    }
+    g.filter = 'none';
+  });
+}
+function sayfaDokusu(tohumNo = 11) {
+  const r = tohum(tohumNo);
+  return doku((g, w, h) => {
+    g.fillStyle = '#f6f0e4'; g.fillRect(0, 0, w, h);
+    g.fillStyle = 'rgba(40,34,28,.55)';
+    const m = w * 0.12; let y = h * 0.1;
+    while (y < h * 0.9) { let x = m; while (x < w - m) { const L = 14 + r() * 60; if (x + L > w - m) break; g.fillRect(x, y, L, h * 0.009); x += L + 9; } y += h * 0.032; if (r() < 0.07) y += h * 0.03; }
+  }, 512, 720);
+}
+function kosegen(a, b, kalin, mat) { // iki nokta arası ince silindir (zincir, ip)
+  const d = new THREE.Vector3().subVectors(b, a), m = new THREE.Mesh(new THREE.CylinderGeometry(kalin, kalin, d.length(), 6), mat);
+  m.position.copy(a).addScaledVector(d, 0.5); m.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), d.normalize()); return m;
+}
+
+// =================== SAHNELER ===================
+const SAHNELER = {};
+
+// --- Kasap: kütük, mermerli et, satır iner, et ikiye ayrılır, tuz-karabiber yağar ---
+SAHNELER.kasap = ({ scene, camera }) => {
+  const sahne = new THREE.Group(); scene.add(sahne);
+  const kutuk = new THREE.Mesh(new RoundedBoxGeometry(4.6, 0.6, 3.0, 4, 0.07), new THREE.MeshStandardMaterial({ map: odunDokusu('#7d5534'), roughness: 0.8 }));
+  kutuk.position.y = -0.3; sahne.add(kutuk);
+  const zemin = golge(8); zemin.position.y = -0.62; zemin.material.opacity = 0.6; sahne.add(zemin);
+
+  // mermerli et: bulanık sınırlı damar dokusu, kenarda yağ şeridi
+  const R = th => 1 + 0.08 * Math.sin(3 * th + 1) + 0.05 * Math.sin(5 * th);
+  const SX = 1.15, SY = 0.78;
+  const rr = tohum(5);
+  const etDoku = doku((g, w, h) => {
+    const gr = g.createRadialGradient(w / 2, h / 2, 10, w / 2, h / 2, w * 0.55); gr.addColorStop(0, '#8e1c22'); gr.addColorStop(0.7, '#741419'); gr.addColorStop(1, '#5e1015');
+    g.fillStyle = gr; g.fillRect(0, 0, w, h);
+    const px = x => (x / 2.6 + 0.5) * w, py = y => (0.5 - y / 1.9) * h;
+    // kas lifleri: koyu-açık ince dalgalanma
+    for (let i = 0; i < 220; i++) { g.fillStyle = rr() < 0.5 ? `rgba(40,0,5,${0.05 + rr() * 0.08})` : `rgba(190,60,60,${0.04 + rr() * 0.07})`; g.filter = 'blur(3px)'; g.beginPath(); g.ellipse(rr() * w, rr() * h, 6 + rr() * 30, 3 + rr() * 10, rr() * 3, 0, 7); g.fill(); }
+    // mermer damarları: yumuşak, dallanan
+    for (let i = 0; i < 38; i++) {
+      g.strokeStyle = `rgba(244,${222 + rr() * 20},${206 + rr() * 22},${0.18 + rr() * 0.32})`; g.lineWidth = 1.5 + rr() * 5; g.lineCap = 'round'; g.filter = `blur(${1.2 + rr() * 2}px)`;
+      let x = (rr() - 0.5) * 2, y = (rr() - 0.5) * 1.3; g.beginPath(); g.moveTo(px(x), py(y));
+      for (let k = 0; k < 5; k++) { const nx = x + (rr() - 0.5) * 0.4, ny = y + (rr() - 0.5) * 0.3; g.quadraticCurveTo(px((x + nx) / 2 + (rr() - 0.5) * 0.1), py((y + ny) / 2 + (rr() - 0.5) * 0.1), px(nx), py(ny)); x = nx; y = ny; }
+      g.stroke();
+    }
+    for (let i = 0; i < 260; i++) { g.fillStyle = `rgba(245,228,212,${0.15 + rr() * 0.35})`; g.filter = 'blur(1px)'; g.beginPath(); g.arc(rr() * w, rr() * h, 0.8 + rr() * 2.4, 0, 7); g.fill(); }
+    g.filter = 'blur(2px)'; g.strokeStyle = '#f2e3cf'; g.lineWidth = 26; g.beginPath();
+    for (let th = 0.15 * Math.PI; th <= 0.95 * Math.PI; th += 0.02) { const x = Math.cos(th) * R(th) * SX * 0.95, y = Math.sin(th) * R(th) * SY * 0.93; th === 0.15 * Math.PI ? g.moveTo(px(x), py(y)) : g.lineTo(px(x), py(y)); }
+    g.stroke(); g.filter = 'none';
+  }, 1024, 768);
+  etDoku.repeat.set(1 / 2.6, 1 / 1.9); etDoku.offset.set(0.5, 0.5);
+  const etUst = new THREE.MeshPhysicalMaterial({ map: etDoku, roughness: 0.5, clearcoat: 0.25, clearcoatRoughness: 0.4 });
+  const yanDoku = doku((g, w, h) => { g.fillStyle = '#5a1015'; g.fillRect(0, 0, w, h); const r2 = tohum(8); for (let i = 0; i < 400; i++) { g.fillStyle = r2() < 0.15 ? 'rgba(235,215,195,.35)' : `rgba(${100 + r2() * 60},20,25,.25)`; g.fillRect(r2() * w, r2() * h, 2 + r2() * 30, 1 + r2() * 3); } }, 512, 128);
+  yanDoku.wrapS = yanDoku.wrapT = THREE.RepeatWrapping; yanDoku.repeat.set(0.5, 3);
+  const etYan = new THREE.MeshStandardMaterial({ map: yanDoku, roughness: 0.6 });
+  function yarim(bas, son) {
+    const s = new THREE.Shape();
+    for (let i = 0; i <= 60; i++) { const th = bas + (son - bas) * (i / 60), x = Math.cos(th) * R(th) * SX, y = Math.sin(th) * R(th) * SY; i ? s.lineTo(Math.abs(x) < 1e-4 ? 0 : x, y) : s.moveTo(0, y); }
+    s.closePath();
+    const geo = new THREE.ExtrudeGeometry(s, { depth: 0.22, bevelEnabled: true, bevelThickness: 0.04, bevelSize: 0.035, bevelSegments: 4, curveSegments: 48 });
+    const m = new THREE.Mesh(geo, [etUst, etYan]); m.rotation.x = -Math.PI / 2; m.position.y = 0.06; return m;
+  }
+  const et = new THREE.Group(); sahne.add(et);
+  const sol = yarim(Math.PI / 2, Math.PI * 1.5), sag = yarim(-Math.PI / 2, Math.PI / 2); et.add(sol, sag);
+
+  // satır
+  const satir = new THREE.Group(); satir.rotation.order = 'YXZ'; sahne.add(satir);
+  const bs = new THREE.Shape(); bs.moveTo(0, 0.45); bs.lineTo(1.95, 0.45); bs.quadraticCurveTo(2.08, 0.45, 2.08, 0.3); bs.lineTo(2.08, -0.42); bs.quadraticCurveTo(2.08, -0.58, 1.9, -0.58); bs.lineTo(0, -0.58); bs.lineTo(0, 0.45);
+  const delik = new THREE.Path(); delik.absarc(1.78, 0.24, 0.1, 0, Math.PI * 2, true); bs.holes.push(delik);
+  const bicak = new THREE.Mesh(new THREE.ExtrudeGeometry(bs, { depth: 0.03, bevelEnabled: true, bevelThickness: 0.008, bevelSize: 0.012, bevelSegments: 2, curveSegments: 24 }), new THREE.MeshStandardMaterial({ color: 0xc9ccd2, metalness: 1, roughness: 0.22 }));
+  bicak.position.z = -0.015; satir.add(bicak);
+  const sapM = new THREE.MeshStandardMaterial({ map: odunDokusu('#3b2416', 9), roughness: 0.5 });
+  const sap = new THREE.Mesh(new RoundedBoxGeometry(1.15, 0.22, 0.15, 3, 0.06), sapM); sap.position.set(-0.55, 0.32, 0); satir.add(sap);
+  const civiM = new THREE.MeshStandardMaterial({ color: 0xd9dbe0, metalness: 1, roughness: 0.25 });
+  [-0.2, -0.55, -0.9].forEach(x => { const c = new THREE.Mesh(new THREE.CylinderGeometry(0.03, 0.03, 0.17, 16), civiM); c.rotation.x = Math.PI / 2; c.position.set(x, 0.32, 0); satir.add(c); });
+
+  // tuz ve karabiber
+  const N = 70, taneler = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1, 0), new THREE.MeshStandardMaterial({ roughness: 0.6 }), N);
+  const veri = [], mt = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler(), v = new THREE.Vector3(), sc = new THREE.Vector3();
+  const rp = tohum(21);
+  for (let i = 0; i < N; i++) {
+    const tuz = i % 3 !== 0, a = rp() * Math.PI * 2, rd = Math.sqrt(rp());
+    veri.push({ x: Math.cos(a) * rd * 1.0, z: Math.sin(a) * rd * 0.6, gec: rp() * 0.08, b: tuz ? 0.022 + rp() * 0.012 : 0.028 + rp() * 0.01, r: rp() * 6 });
+    taneler.setColorAt(i, new THREE.Color(tuz ? '#f4f1ea' : '#1c1612'));
+  }
+  sahne.add(taneler);
+
+  const bak = new THREE.Vector3(), kp = new THREE.Vector3();
+  return {
+    guncelle(p, t, fare) {
+      const genis = camera.aspect > 1.05, z = genis ? 1 : 1.7;
+      const x0 = genis ? 1.9 : 0, y0 = genis ? -0.3 : 0.9;
+      const kes =araliK(p, 0.43, 0.47), ayir = araliK(p, 0.47, 0.56), kalk = araliK(p, 0.55, 0.64), yag = kis((p - 0.6) / 0.16), son = araliK(p, 0.8, 0.92);
+      sahne.position.set(x0, y0, 0);
+      sahne.rotation.y = -0.35 + t * 0.06 + araliK(p, 0.18, 0.4) * 0.9 - son * 0.7 + fare.x * 0.15;
+
+      sol.position.x = -ayir * 0.34; sag.position.x = ayir * 0.34;
+      sol.rotation.z = ayir * 0.06; sag.rotation.z = -ayir * 0.06;
+
+      // satır: havada bekler, iner, kalkar ve kenara gider
+      const bekle = Math.sin(t * 1.3) * 0.06;
+      satir.rotation.y = Math.PI / 2;
+      satir.position.set(0, 0.34 + 0.58 + (1 - kes) * (0.85 + bekle) + kalk * 2.6, 0.95);
+      satir.rotation.x = -0.55 * (1 - kes) - kalk * 0.4;
+      satir.rotation.z = (1 - kes) * 0.08;
+      satir.visible = kalk < 0.999;
+
+      // tuz-karabiber: yukarıdan düşer, etin üstüne konar
+      taneler.visible = yag > 0;
+      if (taneler.visible) veri.forEach((d, i) => {
+        const u = kis((yag - d.gec) / 0.6), dus = 1 - (1 - u) * (1 - u);
+        const ustY = 0.06 + 0.3;
+        v.set(d.x + (d.x < 0 ? -ayir * 0.34 : ayir * 0.34), ustY + (1 - dus) * 3.2, d.z);
+        e.set(d.r + t * (1 - u), d.r * 2, 0); q.setFromEuler(e); sc.setScalar(d.b * (u > 0 ? 1 : 0.0001));
+        mt.compose(v, q, sc); taneler.setMatrixAt(i, mt);
+      });
+      taneler.instanceMatrix.needsUpdate = true;
+
+      // kamera: darbe anında hafif sarsıntı
+      const sars = kes > 0 && kes < 1 ? 0 : Math.max(0, 1 - (p - 0.47) / 0.03) * (p > 0.47 ? 1 : 0);
+      kp.set(0, 3.1, 9.2 * z);
+      kp.lerp(new THREE.Vector3(0, 2.2, 7.2 * z), araliK(p, 0.2, 0.4) * (1 - araliK(p, 0.6, 0.7)));
+      kp.lerp(new THREE.Vector3(0, 7.4, 6.2 * z), araliK(p, 0.6, 0.7) * (1 - son));
+      kp.lerp(new THREE.Vector3(0, 3.6, 9.6 * z), son);
+      kp.y += Math.sin(t * 60) * 0.05 * sars;
+      camera.position.copy(kp);
+      bak.set(0, 0.1, 0);
+      camera.lookAt(bak);
+    },
+  };
+};
+
+// --- Terazi: mermer kaide, pirinç terazi; ağırlık düşer ve denge kurulur, belgeler uçuşup istiflenir ---
+SAHNELER.terazi = ({ scene, camera }) => {
+  const sahne = new THREE.Group(); scene.add(sahne);
+  const pirinc = new THREE.MeshStandardMaterial({ color: 0xb08d57, metalness: 1, roughness: 0.26 });
+  const mermer = new THREE.MeshPhysicalMaterial({ map: mermerDokusu('#e2dbd0', 'rgba(70,64,58,'), color: 0xd6d0c6, roughness: 0.3, clearcoat: 0.4, clearcoatRoughness: 0.2, envMapIntensity: 0.7 });
+  const k1 = new THREE.Mesh(new THREE.CylinderGeometry(1.3, 1.36, 0.2, 72), mermer); k1.position.y = 0.1; sahne.add(k1);
+  const k2 = new THREE.Mesh(new THREE.CylinderGeometry(1.0, 1.05, 0.16, 72), mermer); k2.position.y = 0.28; sahne.add(k2);
+  const kolon = [[0.0, 0.36], [0.26, 0.36], [0.26, 0.42], [0.14, 0.5], [0.08, 0.62], [0.07, 2.7], [0.11, 2.78], [0.06, 2.86], [0.06, 3.0], [0, 3.0]].map(([x, y]) => new THREE.Vector2(x, y));
+  sahne.add(new THREE.Mesh(new THREE.LatheGeometry(kolon, 48), pirinc));
+  const tepe = new THREE.Mesh(new THREE.SphereGeometry(0.11, 32, 20), pirinc); tepe.position.y = 3.22; sahne.add(tepe);
+  const zemin = golge(5); zemin.position.y = 0.002; sahne.add(zemin);
+
+  const kol = new THREE.Group(); kol.position.y = 3.02; sahne.add(kol);
+  const kiris = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 3.0, 16), pirinc); kiris.rotation.z = Math.PI / 2; kol.add(kiris);
+  const orta = new THREE.Mesh(new THREE.OctahedronGeometry(0.12), pirinc); orta.scale.y = 1.4; kol.add(orta);
+  const kefeler = [-1, 1].map(s => {
+    const uc = new THREE.Mesh(new THREE.SphereGeometry(0.055, 20, 14), pirinc); uc.position.x = s * 1.5; kol.add(uc);
+    const asili = new THREE.Group(); asili.position.x = s * 1.5; kol.add(asili);
+    const kefeY = -1.35;
+    for (let i = 0; i < 3; i++) { const a = (i / 3) * Math.PI * 2; asili.add(kosegen(new THREE.Vector3(0, 0, 0), new THREE.Vector3(Math.cos(a) * 0.5, kefeY + 0.05, Math.sin(a) * 0.5), 0.006, pirinc)); }
+    const tabak = [[0, 0], [0.3, 0.01], [0.48, 0.06], [0.55, 0.13], [0.54, 0.14], [0.47, 0.075], [0.3, 0.025], [0, 0.015]].map(([x, y]) => new THREE.Vector2(x, y));
+    const kefe = new THREE.Mesh(new THREE.LatheGeometry(tabak, 64), pirinc); kefe.position.y = kefeY - 0.08; asili.add(kefe);
+    return { asili, kefeY };
+  });
+  const agirlik = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.18, 0.2, 40), pirinc); sahne.add(agirlik);
+
+  // belgeler
+  const belgeMat = new THREE.MeshStandardMaterial({ map: sayfaDokusu(31), roughness: 0.9, side: THREE.DoubleSide });
+  const belgeler = [];
+  for (let i = 0; i < 9; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(0.78, 1.05), belgeMat); m.userData = { a: (i / 9) * Math.PI * 2, y: 1.2 + (i % 3) * 0.7, r: 1.55 + (i % 2) * 0.35, d: i * 0.37 }; m.scale.setScalar(0.0001); sahne.add(m); belgeler.push(m); }
+
+  const bak = new THREE.Vector3(), kp = new THREE.Vector3();
+  return {
+    guncelle(p, t, fare) {
+      const genis = camera.aspect > 1.05, z = genis ? 1 : 1.7;
+      const x0 = genis ? 1.7 : 0, y0 = genis ? -1.55 : 0.1;
+      const dus = araliK(p, 0.22, 0.3), son = araliK(p, 0.8, 0.92), ucus = araliK(p, 0.4, 0.5) * (1 - araliK(p, 0.6, 0.72)), istif = araliK(p, 0.6, 0.74);
+      sahne.position.set(x0, y0, 0);
+      sahne.rotation.y = -0.18 + Math.sin(t * 0.3) * 0.08 + araliK(p, 0.4, 0.5) * 0.5 - araliK(p, 0.6, 0.72) * 0.5 + fare.x * 0.15;
+
+      // denge: önce eğik, ağırlık düşünce sönümlü salınımla ortalanır
+      const s = kis((p - 0.3) / 0.12);
+      const egim = p < 0.3 ? 0.2 + Math.sin(t * 0.9) * 0.015 : 0.2 * Math.cos(s * Math.PI * 3) * Math.pow(1 - s, 1.6);
+      kol.rotation.z = egim;
+      kefeler.forEach(k => { k.asili.rotation.z = -egim; });
+      // ağırlık: sol kefeye (yukarıda olan) düşer, kefeyle birlikte hareket eder
+      const solUc = new THREE.Vector3(-1.5, 0, 0).applyAxisAngle(new THREE.Vector3(0, 0, 1), egim).add(kol.position);
+      const hedefY = solUc.y + kefeler[0].kefeY - 0.08 + 0.12;
+      agirlik.position.set(solUc.x, hedefY + (1 - dus) * 3.5, 0);
+      agirlik.visible = p > 0.18;
+
+      belgeler.forEach((m, i) => {
+        const u = m.userData, a = u.a + t * 0.25;
+        const yuz = new THREE.Vector3(Math.cos(a) * u.r, u.y + Math.sin(t * 0.8 + u.d) * 0.15, Math.sin(a) * u.r);
+        const yig = new THREE.Vector3(1.85 + ((i * 13) % 5) * 0.012, 0.01 + i * 0.012, 0.6 + ((i * 7) % 4) * 0.015);
+        m.position.copy(yuz).lerp(yig, istif);
+        m.rotation.set(-Math.PI / 2 * istif + (1 - istif) * Math.sin(t + u.d) * 0.4, (1 - istif) * (a + 1.2), (1 - istif) * 0.3 + istif * (0.1 + i * 0.05));
+        m.scale.setScalar(Math.max(0.0001, Math.max(ucus, istif)));
+      });
+
+      kp.set(0, 2.2, 10.5 * z);
+      kp.lerp(new THREE.Vector3(0, 2.6, 9.0 * z), araliK(p, 0.4, 0.5) * (1 - araliK(p, 0.6, 0.7)));
+      kp.lerp(new THREE.Vector3(0, 2.4, 11.0 * z), son);
+      camera.position.copy(kp);
+      bak.set(0, 0.1, 0).lerp(new THREE.Vector3(0, 0.6, 0), araliK(p, 0.4, 0.5) * (1 - araliK(p, 0.6, 0.7)));
+      camera.lookAt(bak);
+    },
+  };
+};
+
+// --- Kitap: kapak açılır, sayfalar kıvrılarak çevrilir, harfler yükselir, sonda kitaplar istiflenir ---
+SAHNELER.kitap = ({ scene, camera }) => {
+  const sahne = new THREE.Group(); scene.add(sahne);
+  const W = 2.0, H = 2.8, kalin = 0.44, yari = kalin / 2;
+  const lacivert = new THREE.MeshPhysicalMaterial({ color: AYAR.kapakRenk || '#14223f', roughness: 0.55, clearcoat: 0.2, sheen: 0.4, sheenColor: new THREE.Color('#3a5080') });
+  const kenarDoku = doku((g, w, h) => { g.fillStyle = '#efe6d4'; g.fillRect(0, 0, w, h); for (let y = 0; y < h; y += 2) { g.fillStyle = `rgba(120,100,70,${0.05 + ((y * 7) % 10) / 90})`; g.fillRect(0, y, w, 1); } }, 64, 256);
+  const kenar = new THREE.MeshStandardMaterial({ map: kenarDoku, roughness: 0.95 });
+  const sayfaUst = new THREE.MeshStandardMaterial({ map: sayfaDokusu(41), roughness: 0.92 });
+  const blokMat = [kenar, kenar, sayfaUst, kenar, kenar, kenar];
+  const baslikDoku = yaziDokusu((g, w, h) => {
+    g.fillStyle = '#c9a063'; g.textAlign = 'center'; g.textBaseline = 'middle';
+    const sat = (AYAR.etiket && AYAR.etiket.ust || '').split('|');
+    g.font = `italic 400 ${Math.round(h * 0.11)}px ${AYAR.serif || 'Georgia'}`;
+    sat.forEach((s, i) => g.fillText(s.trim(), w / 2, h * (0.38 + i * 0.13)));
+    g.fillRect(w * 0.44, h * 0.68, w * 0.12, 3);
+    g.font = `600 ${Math.round(h * 0.03)}px ${AYAR.sans || 'sans-serif'}`; if (g.letterSpacing !== undefined) g.letterSpacing = `${Math.round(h * 0.012)}px`;
+    g.fillText(((AYAR.etiket && AYAR.etiket.alt) || '').toLocaleUpperCase('tr'), w / 2, h * 0.75);
+    g.strokeStyle = 'rgba(201,160,99,.7)'; g.lineWidth = 3; g.strokeRect(w * 0.08, h * 0.06, w * 0.84, h * 0.88);
+  }, 720, 1008);
+
+  function kitapYap(kapakMat, baslikli) {
+    const g = new THREE.Group();
+    const arka = new THREE.Mesh(new RoundedBoxGeometry(W, 0.05, H, 2, 0.02), kapakMat); arka.position.set(W / 2, 0.025, 0); g.add(arka);
+    const sagBlok = new THREE.Mesh(new THREE.BoxGeometry(W - 0.1, yari - 0.04, H - 0.1), blokMat); sagBlok.position.set(W / 2 - 0.02, 0.05 + (yari - 0.04) / 2, 0); g.add(sagBlok);
+    const sirt = new THREE.Mesh(new RoundedBoxGeometry(0.08, kalin + 0.06, H, 2, 0.03), kapakMat); sirt.position.set(-0.01, kalin / 2 + 0.01, 0); g.add(sirt);
+    const kapak = new THREE.Group(); kapak.position.set(0, yari + 0.02, 0); g.add(kapak);
+    const on = new THREE.Mesh(new RoundedBoxGeometry(W, 0.05, H, 2, 0.02), kapakMat); on.position.set(W / 2, yari + 0.005, 0); kapak.add(on);
+    const solBlok = new THREE.Mesh(new THREE.BoxGeometry(W - 0.1, yari - 0.04, H - 0.1), [kenar, kenar, kenar, sayfaUst, kenar, kenar]); solBlok.position.set(W / 2 - 0.02, (yari - 0.04) / 2 - 0.01, 0); kapak.add(solBlok);
+    if (baslikli) { const b = new THREE.Mesh(new THREE.PlaneGeometry(W * 0.92, H * 0.92), new THREE.MeshStandardMaterial({ map: baslikDoku, transparent: true, metalness: 0.6, roughness: 0.35 })); b.rotation.x = -Math.PI / 2; b.position.set(W / 2, yari + 0.032, 0); kapak.add(b); }
+    return { g, kapak, ustY: 0.05 + yari - 0.04 };
+  }
+  const ana = kitapYap(lacivert, true); sahne.add(ana.g); ana.g.position.x = -W / 2;
+  const zemin = golge(6.5); zemin.position.y = -0.005; sahne.add(zemin);
+
+  // çevrilen sayfalar: kıvrılan ince yüzeyler
+  const SAY = 9, SEG = 24, sayfalar = [];
+  const yuzMat = new THREE.MeshStandardMaterial({ map: sayfaDokusu(51), roughness: 0.92, side: THREE.DoubleSide });
+  for (let i = 0; i < SAY; i++) {
+    const geo = new THREE.PlaneGeometry(W - 0.12, H - 0.12, SEG, 1); geo.rotateX(-Math.PI / 2);
+    const m = new THREE.Mesh(geo, yuzMat); m.visible = false; ana.g.add(m);
+    const x0 = geo.attributes.position.array.filter((_, k) => k % 3 === 0).map(x => x + (W - 0.12) / 2);
+    sayfalar.push({ m, x0 });
+  }
+  function sayfaBuk(s, aci, kat) {
+    const pos = s.m.geometry.attributes.position, L = W - 0.12, n = SEG;
+    const pts = [[0, 0]]; let x = 0, y = 0;
+    for (let i = 1; i <= n; i++) { const th = Math.min(Math.PI, aci + Math.sin(aci) * 0.85 * (i / n) * (aci < Math.PI / 2 ? 1 : 0.6)); x += Math.cos(th) * (L / n); y += Math.sin(th) * (L / n); pts.push([x, y]); }
+    for (let k = 0; k < pos.count; k++) { const i = Math.round((s.x0[k] / L) * n); pos.setX(k, pts[i][0]); pos.setY(k, ana.ustY + 0.004 + kat * 0.0015 + pts[i][1]); }
+    pos.needsUpdate = true; s.m.geometry.computeVertexNormals();
+  }
+
+  // yükselen harfler
+  const harfler = [], H_ = 'açğıöşükmlrstnbe'.split('');
+  H_.forEach((ch, i) => {
+    const tex = yaziDokusu((g, w, h) => { g.fillStyle = '#c9a063'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.font = `italic 400 ${h * 0.8}px ${AYAR.serif || 'Georgia'}`; g.fillText(ch, w / 2, h / 2); }, 128, 128);
+    const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, depthWrite: false }));
+    sp.userData = { x: (Math.random() - 0.5) * 3.4, z: (Math.random() - 0.5) * 2.2, h: 1.6 + Math.random() * 2.2, d: Math.random() * 6, b: 0.22 + Math.random() * 0.2 };
+    sp.scale.setScalar(0.0001); sahne.add(sp); harfler.push(sp);
+  });
+
+  // sonda altına gelen iki kitap
+  const digerRenkler = AYAR.digerKapaklar || ['#6e2430', '#1f3b2f'];
+  const yigin = digerRenkler.map(c => { const k = kitapYap(new THREE.MeshPhysicalMaterial({ color: c, roughness: 0.55, sheen: 0.4 }), false); k.g.scale.setScalar(0.0001); sahne.add(k.g); return k; });
+
+  const bak = new THREE.Vector3(), kp = new THREE.Vector3();
+  return {
+    guncelle(p, t, fare) {
+      const genis = camera.aspect > 1.05, z = genis ? 1 : 2.0;
+      const x0 = genis ? 1.55 : 0, y0 = genis ? -0.2 : 1.1;
+      const dik = 1 - araliK(p, 0.2, 0.32), ac = araliK(p, 0.28, 0.4) * (1 - araliK(p, 0.8, 0.88)), cevir = kis((p - 0.42) / 0.2), son = araliK(p, 0.84, 0.95);
+      sahne.position.set(x0, y0 + son * 0.1, 0);
+      sahne.rotation.x = dik * 1.05;
+      sahne.rotation.y = -0.25 + t * 0.05 * dik + dik * Math.sin(t * 0.6) * 0.08 + son * -0.5 + fare.x * 0.12;
+      sahne.rotation.z = dik * 0.12;
+      ana.kapak.rotation.z = ac * Math.PI;
+
+      sayfalar.forEach((s, i) => {
+        const u = kis(cevir * (SAY + 2) / SAY - i / SAY * 1.0) * (1 - araliK(p, 0.8, 0.88));
+        const a = yumusak(kis((cevir * (SAY + 3) - i) / 3)) * Math.PI * (1 - araliK(p, 0.8, 0.88));
+        s.m.visible = ac > 0.98 && a > 0.001 && a < Math.PI - 0.001; if (s.m.visible) sayfaBuk(s, a, i);
+      });
+
+      const hv = araliK(p, 0.42, 0.5) * (1 - araliK(p, 0.66, 0.76));
+      harfler.forEach(sp => { const u = sp.userData, k = ((t * 0.12 + u.d) % 1); sp.position.set(u.x + Math.sin(t * 0.7 + u.d) * 0.2, 0.4 + k * u.h, u.z); sp.scale.setScalar(Math.max(0.0001, u.b * hv * Math.sin(k * Math.PI))); });
+
+      yigin.forEach((k, i) => {
+        const g = araliK(p, 0.86 + i * 0.03, 0.95 + i * 0.02);
+        k.g.scale.setScalar(Math.max(0.0001, g)); k.g.position.set(-W / 2 + 0.06 * (i + 1) * (i % 2 ? -1 : 1), -(kalin + 0.08) * (i + 1) * g, 0.05 * (i ? -1 : 1)); k.g.rotation.y = (i ? -0.07 : 0.05) * g;
+      });
+      ana.g.position.y = 0;
+      sahne.position.y += son * (kalin + 0.08) * 1.6;
+
+      kp.set(0, 4.6, 8.4 * z);
+      kp.lerp(new THREE.Vector3(0, 8.2, 4.6 * z), araliK(p, 0.58, 0.68) * (1 - son));
+      kp.lerp(new THREE.Vector3(0, 3.8, 9.4 * z), son);
+      camera.position.copy(kp);
+      bak.set(0, 0, 0).lerp(new THREE.Vector3(genis ? -0.6 : 0, 0, genis ? 0 : 0.8), araliK(p, 0.58, 0.68) * (1 - son));
+      camera.lookAt(bak);
+    },
+  };
+};
+
+// --- Oje: cam şişe, renk değişimi, kapak açılır, fırça çıkar, sonunda renk yelpazesi ---
+SAHNELER.oje = ({ scene, camera, renkler }) => {
+  const camMat = () => new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.04, transmission: 1, thickness: 0.35, ior: 1.45, specularIntensity: 0.55, clearcoat: 0.6, clearcoatRoughness: 0.04, envMapIntensity: 0.6 });
+  const siyah = new THREE.MeshPhysicalMaterial({ color: 0x121013, roughness: 0.2, metalness: 0.15, clearcoat: 1, clearcoatRoughness: 0.06 });
+  const altin = new THREE.MeshStandardMaterial({ color: 0xcaa46c, metalness: 1, roughness: 0.2 });
+  const etiket = yaziDokusu((g, w, h) => {
+    const e = AYAR.etiket || {};
+    g.fillStyle = '#d8b884'; g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.font = `italic 500 ${Math.round(h * 0.36)}px ${AYAR.serif || 'Georgia'}`; g.fillText(e.ust || '', w / 2, h * 0.42);
+    g.font = `600 ${Math.round(h * 0.085)}px ${AYAR.sans || 'sans-serif'}`;
+    if (g.letterSpacing !== undefined) g.letterSpacing = `${Math.round(h * 0.03)}px`;
+    g.fillText((e.alt || '').toLocaleUpperCase('tr'), w / 2, h * 0.74);
+    g.fillRect(w * 0.42, h * 0.6, w * 0.16, 2);
+  });
+  const etiketMat = new THREE.MeshBasicMaterial({ map: etiket, transparent: true, depthWrite: false });
+
+  function sise(renk) {
+    const g = new THREE.Group();
+    const cam = camMat();
+    g.add(new THREE.Mesh(new RoundedBoxGeometry(1.5, 1.7, 1.0, 6, 0.2), cam));
+    const sivi = new THREE.MeshPhysicalMaterial({ color: renk.clone(), roughness: 0.14, clearcoat: 1, clearcoatRoughness: 0.05 });
+    const ic = new THREE.Mesh(new RoundedBoxGeometry(1.26, 1.47, 0.76, 5, 0.14), sivi); ic.position.y = -0.03; g.add(ic);
+    const boyun = new THREE.Mesh(new THREE.CylinderGeometry(0.25, 0.28, 0.26, 48), cam); boyun.position.y = 0.97; g.add(boyun);
+    const kapak = new THREE.Group(); kapak.position.y = 0.86; g.add(kapak);
+    const pr = [[0, 0], [0.35, 0], [0.372, 0.025], [0.372, 1.38], [0.358, 1.46], [0.3, 1.5], [0, 1.5]].map(([x, y]) => new THREE.Vector2(x, y));
+    kapak.add(new THREE.Mesh(new THREE.LatheGeometry(pr, 72), siyah));
+    const halka = new THREE.Mesh(new THREE.CylinderGeometry(0.378, 0.378, 0.07, 72), altin); halka.position.y = 0.06; kapak.add(halka);
+    const sap = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.045, 1.2, 16), siyah); sap.position.y = -0.6; kapak.add(sap);
+    const firca = new THREE.Mesh(new THREE.ConeGeometry(0.1, 0.34, 32), sivi); firca.rotation.x = Math.PI; firca.position.y = -1.37; kapak.add(firca);
+    const damla = new THREE.Mesh(new THREE.SphereGeometry(0.05, 24, 16), sivi); damla.position.y = -1.56; damla.visible = false; kapak.add(damla);
+    const et = new THREE.Mesh(new THREE.PlaneGeometry(1.0, 0.5), etiketMat); et.position.set(0, -0.08, 0.505); g.add(et);
+    return { g, sivi, kapak, damla };
+  }
+
+  const ana = sise(renkler[0]); scene.add(ana.g);
+  const yelpaze = [];
+  renkler.forEach((c, i) => { if (i === 2) return; const s = sise(c); s.g.scale.setScalar(0.0001); scene.add(s.g); yelpaze.push({ s, slot: i }); });
+  const zemin = golge(3.4); scene.add(zemin);
+
+  // havada süzülen damlalar (bordo bölümünde)
+  const damlalar = [];
+  for (let i = 0; i < 11; i++) {
+    const m = new THREE.Mesh(new THREE.SphereGeometry(1, 40, 28), ana.sivi);
+    const a = (i / 11) * Math.PI * 2 + (i % 2) * 0.4, r = 1.55 + ((i * 37) % 10) / 10;
+    m.userData = { a, r, y: -0.6 + ((i * 53) % 17) / 10, b: 0.06 + ((i * 29) % 9) / 70, h: 0.4 + (i % 5) * 0.15 };
+    m.scale.setScalar(0.0001); scene.add(m); damlalar.push(m);
+  }
+
+  const sira = [2, 3, 4, 1, 0];
+  const tmp = new THREE.Color();
+  let secilen = 0, aktif = 0;
+  function renkAt(p) {
+    if (p < 0.3) return [renkler[0], 0];
+    if (p < 0.42) { const u = araliK(p, 0.3, 0.42); return [tmp.copy(renkler[0]).lerp(renkler[2], u), u < 0.5 ? 0 : 2]; }
+    if (p < 0.62) return [renkler[2], 2];
+    if (p < 0.8) {
+      const u = kis((p - 0.62) / 0.18) * (sira.length - 1), i = Math.min(sira.length - 2, Math.floor(u)), f = yumusak(u - i);
+      return [tmp.copy(renkler[sira[i]]).lerp(renkler[sira[i + 1]], f), f < 0.5 ? sira[i] : sira[i + 1]];
+    }
+    const u = araliK(p, 0.8, 0.85); return [tmp.copy(renkler[sira[sira.length - 1]]).lerp(renkler[secilen], u), u < 0.5 ? sira[sira.length - 1] : secilen];
+  }
+
+  const bak = new THREE.Vector3(), kpos = new THREE.Vector3();
+  return {
+    aktifRenk: () => aktif,
+    renkSec: i => { secilen = i; },
+    guncelle(p, t, fare) {
+      const genis = camera.aspect > 1.05, z = genis ? 1 : 1.75;
+      const x0 = genis ? 1.55 : 0, y0 = genis ? -0.35 : 1.0;
+      const son = araliK(p, 0.8, 0.92), kapakAc = araliK(p, 0.44, 0.56) - araliK(p, 0.66, 0.75);
+
+      const fx = genis ? 2.7 : 0, fsc = genis ? 0.78 : 0.42, fy = genis ? -0.25 : 1.5, ara = genis ? 1.38 : 0.74;
+      const [renk, ai] = renkAt(p); ana.sivi.color.copy(renk); aktif = ai;
+      ana.g.position.set(x0 + (fx - x0) * son, y0 + (fy - y0) * son + Math.sin(t * 1.1) * 0.05 * (1 - son), 0);
+      ana.g.scale.setScalar(1 + (fsc - 1) * son);
+      ana.g.rotation.y = -0.5 + t * 0.22 * (1 - kapakAc) + p * Math.PI * 3.2 + fare.x * 0.35;
+      ana.g.rotation.x = 0.05 + fare.y * 0.12 + Math.sin(t * 0.7) * 0.03;
+      ana.g.rotation.z = Math.sin(t * 0.5) * 0.02 - kapakAc * 0.06;
+      ana.kapak.position.y = 0.86 + kapakAc * 1.55;
+      ana.kapak.rotation.y = kapakAc * Math.PI * 1.25;
+      ana.kapak.rotation.z = araliK(p, 0.5, 0.58) * 0.32 * (1 - araliK(p, 0.66, 0.72));
+      ana.damla.visible = kapakAc > 0.85;
+      if (ana.damla.visible) { const d = (t * 0.6) % 1; ana.damla.position.y = -1.56 - d * d * 0.5; ana.damla.scale.set(1 - d * 0.3, 1 + d * 1.4, 1 - d * 0.3); }
+
+      const dg = araliK(p, 0.34, 0.44) * (1 - araliK(p, 0.58, 0.66));
+      damlalar.forEach((m, i) => {
+        const u = m.userData, a = u.a + t * 0.18 * (i % 2 ? 1 : -1);
+        m.position.set(ana.g.position.x + Math.cos(a) * u.r, ana.g.position.y + u.y + Math.sin(t * u.h + i) * 0.12, Math.sin(a) * u.r * 0.7);
+        m.scale.setScalar(Math.max(0.0001, u.b * dg));
+      });
+
+      yelpaze.forEach(({ s, slot }, k) => {
+        const o = slot - 2;
+        const sc = araliK(p, 0.8 + k * 0.012, 0.9 + k * 0.012);
+        s.g.position.set(fx + o * ara * (0.6 + 0.4 * sc), fy + Math.sin(t * 1.1 + slot) * 0.04, -Math.abs(o) * 0.9);
+        s.g.rotation.y = -o * 0.28 + Math.sin(t * 0.4 + slot) * 0.08 + fare.x * 0.2;
+        s.g.scale.setScalar(Math.max(0.0001, sc * fsc));
+      });
+
+      zemin.position.set(ana.g.position.x, ana.g.position.y - 0.9, 0);
+      zemin.position.y = ana.g.position.y - 0.9 * ana.g.scale.x;
+      zemin.scale.set(1 + son * 2.6, 1 + son * 0.4, 1); zemin.material.opacity = 0.5 - son * 0.15;
+
+      // kamera: başta geniş, kapak açılınca fırçaya yaklaşır, sonda yelpaze için geri çekilir
+      const yak = kapakAc;
+      kpos.set(0, 0.35, 11.5 * z);
+      kpos.lerp(new THREE.Vector3(x0 * 0.5, 1.2, 9.4 * z), yak);
+      kpos.lerp(new THREE.Vector3(0, 1.1, 13.5 * z), son);
+      camera.position.copy(kpos);
+      bak.set(0, 0.25, 0).lerp(new THREE.Vector3(x0 * 0.9, genis ? 1.3 : 0.9, 0), yak).lerp(new THREE.Vector3(0, 0.35, -0.8), son);
+      camera.lookAt(bak);
+    },
+  };
+};
+
+// =================== ÇALIŞTIRICI ===================
+function baslat() {
+  const renderer = new THREE.WebGLRenderer({ canvas: tuval, antialias: true, alpha: true, powerPreference: 'high-performance' });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.75));
+  renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 0.95;
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color(AYAR.arka && AYAR.arka[0] ? AYAR.arka[0][1] : '#f3ede6');
+  const pm = new THREE.PMREMGenerator(renderer);
+  scene.environment = pm.fromScene(new RoomEnvironment(renderer), 0.04).texture;
+  const anahtar = new THREE.DirectionalLight(0xffffff, 1.7); anahtar.position.set(3, 5, 4); scene.add(anahtar);
+  const arka = new THREE.DirectionalLight(0xffe6d6, 0.9); arka.position.set(-4, 2, -3); scene.add(arka);
+  const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 100);
+
+  const renkler = (AYAR.renkler || [{ hex: '#c9a18d' }]).map(r => new THREE.Color(r.hex));
+  const sahne = (SAHNELER[AYAR.sahne] || SAHNELER.oje)({ scene, camera, renkler, THREE });
+
+  function boyut() {
+    const w = yapiskan.clientWidth, h = yapiskan.clientHeight;
+    renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
+  }
+  boyut(); addEventListener('resize', boyut);
+
+  // bölüm yazıları, renk düğmeleri, sayaç
+  const yazilar = [...bolum.querySelectorAll('.sn-bolum')], N = yazilar.length;
+  const sayac = bolum.querySelector('.sn-sayac b');
+  const dugmeler = [...bolum.querySelectorAll('.sn-renk')];
+  const renkAdi = bolum.querySelector('.sn-renk-ad');
+  dugmeler.forEach((d, i) => d.addEventListener('click', () => { sahne.renkSec && sahne.renkSec(i); }));
+
+  const duraklar = (AYAR.arka || [[0, '#f3ede6'], [1, '#f3ede6']]).map(([p, h]) => [p, new THREE.Color(h)]);
+  const ac = new THREE.Color();
+  function arkaRengi(p) {
+    for (let i = 0; i < duraklar.length - 1; i++) {
+      const [a, ca] = duraklar[i], [b, cb] = duraklar[i + 1];
+      if (p <= b) return ac.copy(ca).lerp(cb, yumusak(kis((p - a) / (b - a || 1))));
+    }
+    return ac.copy(duraklar[duraklar.length - 1][1]);
+  }
+
+  const fare = { x: 0, y: 0 }, fh = { x: 0, y: 0 };
+  addEventListener('pointermove', e => { fh.x = (e.clientX / innerWidth - 0.5) * 2; fh.y = (e.clientY / innerHeight - 0.5) * 2; }, { passive: true });
+
+  // test: ?snp=0.5 kaydırmayı o noktaya sabitler (ekran görüntüsü için)
+  const zorla = new URLSearchParams(location.search).get('snp');
+  function hedefP() {
+    if (zorla !== null) return kis(Number(zorla) || 0);
+    const r = bolum.getBoundingClientRect(), yol = r.height - innerHeight;
+    return yol > 0 ? kis(-r.top / yol) : 0;
+  }
+  let p = hedefP(), gorunur = true, sonAktif = -1, sonKoyu = null;
+  new IntersectionObserver(e => { gorunur = e[0].isIntersecting; }).observe(bolum);
+  const saat = new THREE.Clock();
+
+  function kare() {
+    requestAnimationFrame(kare);
+    if (!gorunur) return;
+    const t = azHareket ? 0 : saat.getElapsedTime();
+    const hp = hedefP(); p += (hp - p) * (azHareket ? 1 : 0.085); if (Math.abs(hp - p) < 1e-4) p = hp;
+    fare.x += (fh.x - fare.x) * 0.05; fare.y += (fh.y - fare.y) * 0.05;
+    sahne.guncelle(p, t, fare);
+
+    // cam, arkasındaki rengi kırabilsin diye sahne arka planı da aynı renk
+    const c = arkaRengi(p); bolum.style.backgroundColor = '#' + c.getHexString(); scene.background.copy(c);
+    const koyu = (0.2126 * c.r + 0.7152 * c.g + 0.0722 * c.b) < 0.32;
+    if (koyu !== sonKoyu) { bolum.classList.toggle('sn-koyu', koyu); sonKoyu = koyu; }
+
+    yazilar.forEach((el, i) => {
+      let d = p * N - (i + 0.5);
+      if (i === 0 && d < 0) d = 0; if (i === N - 1 && d > 0) d = 0;
+      const g = 1 - yumusak(kis((Math.abs(d) - 0.3) / 0.2));
+      el.style.opacity = g.toFixed(3); el.style.transform = `translate3d(0,${(d * -46).toFixed(1)}px,0)`;
+      el.style.pointerEvents = g > 0.6 ? 'auto' : 'none';
+    });
+    if (sayac) sayac.textContent = String(Math.min(N, Math.floor(p * N) + 1)).padStart(2, '0');
+    const ak = sahne.aktifRenk ? sahne.aktifRenk() : -1;
+    if (ak !== sonAktif) { dugmeler.forEach((d, i) => d.classList.toggle('on', i === ak)); if (renkAdi && AYAR.renkler[ak]) renkAdi.textContent = AYAR.renkler[ak].ad; sonAktif = ak; }
+    bolum.style.setProperty('--sn-ipucu', p < 0.02 ? 1 : 0);
+
+    renderer.render(scene, camera);
+  }
+  bolum.classList.add('hazir');
+  if (window.ScrollTrigger) requestAnimationFrame(() => window.ScrollTrigger.refresh());
+  kare();
+}
+
+if (webglVar()) { try { baslat(); } catch (e) { console.warn('sinema', e); bolum.classList.add('sn-yok'); } }
+else bolum.classList.add('sn-yok');
+
+</script><!--/SINEMA-JS-->
 </body>
 </html>
